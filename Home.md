@@ -54,15 +54,15 @@ curl -O https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
    * Include "bash" regardless of whether or not you are using the Bash shell
-   * If you did not download the installer to your Downloads directory, replace \obj{~/Downloads} with the path to the file you downloaded.
+   * If you did not download the installer to your Downloads directory, replace **~/Downloads** with the path to the file you downloaded.
 ..* Follow prompts on installer screens. Scroll down and enter 'yes' to accept the license terms.
 
 5. When prompted to accept or change the default install location, you can specify the install location. For example, to change the install location to your sbarc directory (recommended?), enter the following:
 ```
-/home/sbarc/students/montini/miniconda3 
+/home/sbarc/students/username/miniconda3 
 ```
 
-   *Replace \obj{montini} with your username
+   * Replace **username** with your username
 
     
 6. Prompt to run conda init (y/n):
@@ -77,9 +77,9 @@ bash Miniconda3-latest-Linux-x86_64.sh
 
 8. Add the following line to your .cshrc file:
 ```
-source /home/sbarc/students/montini/miniconda3/etc/profile.d/conda.csh 
+source /home/sbarc/students/username/miniconda3/etc/profile.d/conda.csh 
 ```
-   * Replace \obj{}</home/sbarc/students/montini>} with the path to your install location.
+   * Replace **</home/sbarc/students/username>** with the path to your install location.
 
 9. Close the terminal and open a new window for the installation to take effect.
    * Test your installation:
