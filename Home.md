@@ -168,7 +168,9 @@ Sometimes, Jupyter Notebook on Chrome in MARS is VERY laggy, so here is a way to
 **MAC/Linux OS**
 
 Next you will use secure shell to allow a tunnel from your remote host (great) to your local machine. Launch terminal and TYPE:
-```ssh -L localhost:8888:localhost:8889 username@great.eri.ucsb.edu 
+
+```
+ssh -L localhost:8888:localhost:8889 username@great.eri.ucsb.edu 
 ```
 
 8888 being the port on your LOCAL MACHINE and 8889 being the port on your REMOTE MACHINE (e.g. great)
