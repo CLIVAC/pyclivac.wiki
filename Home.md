@@ -41,8 +41,10 @@ We used the following data for our examples:
 
 ##### Installing Miniconda on Great
 
-1. Log on to great through the JupyterHub 
-2. Ooen a terminal in JupyterHub by going to "New" and then selecting "Terminal.
+1. Log on to [great through the JupyterHub](https://great.eri.ucsb.edu:8004/)
+  * If you are not connected to the ERI network, you must connect with the VPN before you can login. 
+
+2. Open a terminal in JupyterHub by going to "New" and then selecting "Terminal.
 3. Download the Miniconda installer for Linux: ["Miniconda Linux 64-bit" with Python 3.7](https://docs.conda.io/en/latest/miniconda.html) by typing the following in your terminal.
  ```
 curl -O https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
@@ -87,18 +89,30 @@ source /home/sbarc/students/montini/miniconda3/etc/profile.d/conda.csh
 #### Conda Environments
 Next we need to create a conda environment for pyclivac and install a kernel for JupyterHub. The following give instructions on creating an environment from a YAML file (best practice):
 
-1. create a yaml file named **pyclivac_environment.yml** with the following:
+1. create a yaml file named **pyclivac_environment.yml** that includes the following:
 
 ```
-name: pyclivac \\
-channels: 
-  - conda-forge 
+name: pyclivac
+channels:
+  - conda-forge
   - defaults  
-dependencies: 
-  - python=3.7 
-  - pip 
-  - numpy 
+dependencies:
+  - python=3.7
+  - pip
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - netcdf4
+  - xarray
+  - dask
+  - bottleneck
+  - cartopy
+  - seaborn
+  - cmocean
+  - metpy
   - ipykernel
+  - jupyter
 ```
 
 2. Create a new environment from **pyclivac_environment.yml**:
@@ -130,8 +144,15 @@ To update an environment if you need to update a package or add a new package to
 1. If adding a new package to your environment, edit your **pyclivac_environment.yml** file
 ..* If package is not available through conda or conda-forge, add the package in the following way:
 ```
+name: env_name
+channels:
+  - conda-forge
+  - defaults  
+dependencies:
+  - python=3.7
   - pip
-      - ecmwfapi
+  - pip:
+    - packagename
 ```
 2. Save and close your **.yml** file. 
 
