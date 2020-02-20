@@ -30,9 +30,8 @@ We used the following data for our examples:
 
 ### Setup Your Pyclivac Environment
 
-#### 1. Introduction
 
-##### What is Conda?
+#### What is Conda?
 
 *Conda* is a package and environment manager, which is used to:
 
@@ -52,8 +51,8 @@ curl -O https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 ```
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
-..* Include "bash" regardless of whether or not you are using the Bash shell
-..* If you did not download the installer to your Downloads directory, replace \obj{~/Downloads} with the path to the file you downloaded.
+   * Include "bash" regardless of whether or not you are using the Bash shell
+   * If you did not download the installer to your Downloads directory, replace \obj{~/Downloads} with the path to the file you downloaded.
 ..* Follow prompts on installer screens. Scroll down and enter 'yes' to accept the license terms.
 
 5. When prompted to accept or change the default install location, you can specify the install location. For example, to change the install location to your sbarc directory (recommended?), enter the following:
@@ -61,12 +60,12 @@ bash Miniconda3-latest-Linux-x86_64.sh
 /home/sbarc/students/montini/miniconda3 
 ```
 
-..*Replace \obj{montini} with your username
+   *Replace \obj{montini} with your username
 
     
 6. Prompt to run conda init (y/n):
-..*'yes' : conda will modify your shell scripts (recommended?)
-..*'no' : conda will not modify shell scripts. You can initialize later (after the installation process) by running the following commands:
+   *'yes' : conda will modify your shell scripts (recommended?)
+   *'no' : conda will not modify shell scripts. You can initialize later (after the installation process) by running the following commands:
 ```
   source <path/to/conda>/bin/activate
   conda init
@@ -78,18 +77,17 @@ bash Miniconda3-latest-Linux-x86_64.sh
 ```
 source /home/sbarc/students/montini/miniconda3/etc/profile.d/conda.csh 
 ```
-..* Replace \obj{}</home/sbarc/students/montini>} with the path to your install location.
+   * Replace \obj{}</home/sbarc/students/montini>} with the path to your install location.
 
 9. Close the terminal and open a new window for the installation to take effect.
-..* Test your installation:
+   * Test your installation:
 ```conda list```
     
 
-% ************************************** 
-##### Conda Environments
+#### Conda Environments
 Next we need to create a conda environment for pyclivac and install a kernel for JupyterHub. The following give instructions on creating an environment from a YAML file (best practice):
 
-1. create a yaml file named pyclivac-environment.yml with the following:
+1. create a yaml file named **pyclivac_environment.yml** with the following:
 
 ```
 name: pyclivac \\
@@ -103,17 +101,15 @@ dependencies:
   - ipykernel
 ```
 
-2. Create a new environment from **environment.yml**:
+2. Create a new environment from **pyclivac_environment.yml**:
 
-```
-conda env create -f environment.yml 
-```
+```conda env create -f pyclivac_environment.yml ```
+
 The first line of the **.yml** file sets the environment's name.
 
 3. Activate the new environment:
-```
-conda activate pyclivac 
-```
+
+```conda activate pyclivac ```
 
 4. Install Kernel named "Python (pyclivac)" for JupyterHub
 ```
@@ -128,7 +124,7 @@ conda info
 ```
 
 
-##### Updating environments
+#### Updating environments
 To update an environment if you need to update a package or add a new package to an environment, do the following:
 
 1. If adding a new package to your environment, edit your **pyclivac_environment.yml** file
