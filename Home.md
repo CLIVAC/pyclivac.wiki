@@ -55,7 +55,7 @@ bash Miniconda3-latest-Linux-x86_64.sh
 ```
    * Include "bash" regardless of whether or not you are using the Bash shell
    * If you did not download the installer to your Downloads directory, replace **~/Downloads** with the path to the file you downloaded.
-..* Follow prompts on installer screens. Scroll down and enter 'yes' to accept the license terms.
+   * Follow prompts on installer screens. Scroll down and enter 'yes' to accept the license terms.
 
 5. When prompted to accept or change the default install location, you can specify the install location. For example, to change the install location to your sbarc directory (recommended?), enter the following:
 ```
@@ -66,8 +66,8 @@ bash Miniconda3-latest-Linux-x86_64.sh
 
     
 6. Prompt to run conda init (y/n):
-   *'yes' : conda will modify your shell scripts (recommended?)
-   *'no' : conda will not modify shell scripts. You can initialize later (after the installation process) by running the following commands:
+   * 'yes' : conda will modify your shell scripts (recommended?)
+   * 'no' : conda will not modify shell scripts. You can initialize later (after the installation process) by running the following commands:
 ```
   source <path/to/conda>/bin/activate
   conda init
@@ -142,7 +142,7 @@ conda info
 To update an environment if you need to update a package or add a new package to an environment, do the following:
 
 1. If adding a new package to your environment, edit your **pyclivac_environment.yml** file
-..* If package is not available through conda or conda-forge, add the package in the following way:
+   * If package is not available through conda or conda-forge, add the package in the following way:
 ```
 name: env_name
 channels:
@@ -179,7 +179,9 @@ ssh -L localhost:8888:localhost:8889 username@great.eri.ucsb.edu
 
 In Windows Powershell (or equivalent), TYPE: 
 
-```ssh -L localhost:8888:localhost:8889 username@great.eri.ucsb.edu ```
+```
+ssh -L localhost:8888:localhost:8889 username@great.eri.ucsb.edu
+```
 
 You will be prompted to enter your password for great. 
 
