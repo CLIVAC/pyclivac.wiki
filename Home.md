@@ -1,7 +1,4 @@
-**Team**: CLIVACians
-
-## <pre> Welcome to the ![pyclivac](https://raw.githubusercontent.com/sburtner/Womxn-Hacks/master/images/logo_smaller.png) wiki! </pre>
-
+**Team**: Tessa Montini and Deanna Nash
 
 ## About Us
 Pyclivac was created to help aid graduate students who study climate variations and changes to learn how to code in python. 
