@@ -138,7 +138,7 @@ conda info
 ```
 
 
-#### Updating environments
+### Updating environments
 To update an environment if you need to update a package or add a new package to an environment, do the following:
 
 1. If adding a new package to your environment, edit your **pyclivac_environment.yml** file
@@ -161,9 +161,9 @@ dependencies:
 conda env update -n pyclivac --file pyclivac_environment.yml
 ```
 
-#### Launch Jupyter Notebook on Great from Local Machine
+### Launch Jupyter Notebook on Great from Local Machine
 
-Sometimes, Jupyter Notebook on Chrome in MARS is VERY laggy, so here is a way to tunnel in directly and launch the notebook from your local machine's browser. 
+An alternative to using the JupyterHub instance is tunneling into Jupyter Notebook on Great from your local machine. Sometimes, Jupyter Notebook on Chrome in MARS is VERY laggy, so here is a way to tunnel in directly and launch the notebook from your local machine's browser. 
 
 **MAC/Linux OS**
 
