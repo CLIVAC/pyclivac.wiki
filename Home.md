@@ -134,6 +134,7 @@ python -m ipykernel install --user --name pyclivac --display-name "Python (pycli
 
 The --name value is used by Jupyter internally. These commands will overwrite any existing kernel with the same name. --display-name is what you see in the notebook menus.
 
+When you use Jupyter Hub you will need to change the default kernel for the notebook you are using by selecting Kernel - Change Kernel - Python (pyclivac).
 
 #### Updating environments
 To update an environment if you need to update a package or add a new package to an environment, do the following:
