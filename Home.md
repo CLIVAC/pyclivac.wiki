@@ -125,20 +125,17 @@ The first line of the **.yml** file sets the environment's name.
 
 ```conda activate pyclivac ```
 
-4. Install Kernel named "Python (pyclivac)" for JupyterHub
+#### Install Python Kernel for Jupyter Notebook
+
+1. Install Kernel named "Python (pyclivac)" for JupyterHub
 ```
 python -m ipykernel install --user --name pyclivac --display-name "Python (pyclivac)"
 ```
 
 The --name value is used by Jupyter internally. These commands will overwrite any existing kernel with the same name. --display-name is what you see in the notebook menus.
 
-5. Verify environment was installed correctly
-```
-conda info 
-```
 
-
-### Updating environments
+#### Updating environments
 To update an environment if you need to update a package or add a new package to an environment, do the following:
 
 1. If adding a new package to your environment, edit your **pyclivac_environment.yml** file
