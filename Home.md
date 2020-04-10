@@ -32,5 +32,5 @@ Learning to code Python can be challenging. We wanted to create an environment t
 
 We used the following data for our examples: 
 - 2 m surface temperature data: [ERA-Interim](https://cdip.ucsd.edu/m/documents/data_access.html)
-- NWS station data 
+- Station Data from [University of Utah Mesowest](https://mesowest.utah.edu/cgi-bin/droman/download_api2.cgi?stn=KSBA&year1=2019&day1=31&month1=03&hour1=00&timetype=LOCAL&unit=0)
 
