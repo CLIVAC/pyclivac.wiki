@@ -42,10 +42,11 @@ source /home/sbarc/students/username/miniconda3/etc/profile.d/conda.csh
 ```conda list```
     
 #### Clone the Pyclivac Repository
+1. Create your [github](github.com) account or login to your existing one. If you are a student, you are elgible for the [Github Student Developer Pack](https://education.github.com/pack), which gives you access to a Free Github Pro account while you are a student. 
 
-1. In terminal on Great, make a new directory that you would like to clone the Pyclivac Repository into. (Recommended: /home/sbarc/students/username/repos)
+2. In terminal on Great, make a new directory that you would like to clone the Pyclivac Repository into. (Recommended: /home/sbarc/students/username/repos)
 
-2. Clone the Pyclivac repository: 
+3. Clone the Pyclivac repository: 
 
 ```git clone https://github.com/dlnash/pyclivac.git```
 
