@@ -45,7 +45,7 @@ source /home/sbarc/students/username/miniconda3/etc/profile.d/conda.csh
 
 1. In terminal on Great, make a new directory that you would like to clone the Pyclivac Repository into. (Recommended: /home/sbarc/students/username/repos)
 
-2. Clone the Pyclivac repository by typing: 
+2. Clone the Pyclivac repository: 
 
 ```git clone https://github.com/dlnash/pyclivac.git```
 
