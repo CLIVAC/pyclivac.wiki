@@ -18,8 +18,10 @@ To update conda:  `conda update conda`
 - **Environments:** ...
 
 #### Why use conda environments?
+...
 
 #### Base Environment and Additional Environments
+...
 
 
 ## Managing Environments
@@ -59,5 +61,8 @@ To update a single package in the **active** environment:
 `conda update <package_name>`
 
 #### Deleting an environment
+...
 
 #### Changing the command prompt
+...
+
