@@ -15,29 +15,28 @@ Learning to code Python can be challenging. We wanted to create an environment t
 - coders of all levels
 - students, researchers, and faculty of the CLIVAC group at UCSB
 
-### Data
-
-We used the following data for our examples: 
-- 2 m surface temperature data: [ERA-Interim](https://cdip.ucsd.edu/m/documents/data_access.html)
-- NWS station data 
-
 ### Intended Workflow
 
 1. Setup your own Miniconda distribution on great, setup the pyclivac environment, install the pyclivac kernel for use in JupyterHub (you only have to do this once)
 2. Run simple examples in pyclivac.
 3. Run advanced examples in pyclivac or start your own research!
 
+### Tools
+
+- Python
+- Conda
+- Jupyter notebook
+- Git (pyclivac repository)
+
+### Data
+
+We used the following data for our examples: 
+- 2 m surface temperature data: [ERA-Interim](https://cdip.ucsd.edu/m/documents/data_access.html)
+- NWS station data 
+
+
 
 ### Setup Your Pyclivac Environment
-
-
-#### What is Conda?
-
-*Conda* is a package and environment manager, which is used to:
-
-1. install Python packages on your computer;
-2. create and manage multiple Python environments, each containing a different set of packages.
-
 
 ##### Installing Miniconda on Great
 
@@ -86,7 +85,7 @@ source /home/sbarc/students/username/miniconda3/etc/profile.d/conda.csh
 ```conda list```
     
 
-#### Conda Environments
+#### Create a new conda environment
 Next we need to create a conda environment for pyclivac and install a kernel for JupyterHub. The following give instructions on creating an environment from a YAML file (best practice):
 
 1. create a yaml file named **pyclivac_environment.yml** that includes the following:
@@ -136,25 +135,4 @@ The --name value is used by Jupyter internally. These commands will overwrite an
 
 When you use Jupyter Hub you will need to change the default kernel for the notebook you are using by selecting Kernel - Change Kernel - Python (pyclivac).
 
-#### Updating environments
-To update an environment if you need to update a package or add a new package to an environment, do the following:
 
-1. If adding a new package to your environment, edit your **pyclivac_environment.yml** file
-   * If package is not available through conda or conda-forge, add the package in the following way:
-```
-name: env_name
-channels:
-  - conda-forge
-  - defaults  
-dependencies:
-  - python=3.7
-  - pip
-  - pip:
-    - packagename
-```
-2. Save and close your **.yml** file. 
-
-3. Update the environment based on the **.yml** file by running in the terminal (make sure you are in your base environment before updating). 
-```
-conda env update -n pyclivac --file pyclivac_environment.yml
-```
