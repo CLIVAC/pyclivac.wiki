@@ -1,14 +1,11 @@
 #### Installing Miniconda on Great
 
-1. Log on to [great through the JupyterHub](https://great.eri.ucsb.edu:8004/)
-  * If you are not connected to the ERI network, you must connect with the VPN before you can login. 
-
-2. Open a terminal in JupyterHub by going to "New" and then selecting "Terminal.
-3. Download the Miniconda installer for Linux: ["Miniconda Linux 64-bit" with Python 3.7](https://docs.conda.io/en/latest/miniconda.html) by typing the following in your terminal.
+1. Open terminal (through fastX or use SSH to logon to Great).
+2. Download the Miniconda installer for Linux: ["Miniconda Linux 64-bit" with Python 3.7](https://docs.conda.io/en/latest/miniconda.html) by typing the following in your terminal.
  ```
 curl -O https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 ```
-4. Install miniconda by typing the following into your terminal: 
+3. Install miniconda by typing the following into your terminal: 
 ```
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
@@ -16,7 +13,7 @@ bash Miniconda3-latest-Linux-x86_64.sh
    * If you did not download the installer to your Downloads directory, replace **~/Downloads** with the path to the file you downloaded.
    * Follow prompts on installer screens. Scroll down and enter 'yes' to accept the license terms.
 
-5. When prompted to accept or change the default install location, you can specify the install location. For example, to change the install location to your sbarc directory (recommended?), enter the following:
+4. When prompted to accept or change the default install location, you can specify the install location. For example, to change the install location to your sbarc directory (recommended?), enter the following:
 ```
 /home/sbarc/students/username/miniconda3 
 ```
@@ -24,7 +21,7 @@ bash Miniconda3-latest-Linux-x86_64.sh
    * Replace **username** with your username
 
     
-6. Prompt to run conda init (y/n):
+5. Prompt to run conda init (y/n):
    * 'yes' : conda will modify your shell scripts (recommended?)
    * 'no' : conda will not modify shell scripts. You can initialize later (after the installation process) by running the following commands:
 ```
@@ -32,23 +29,30 @@ bash Miniconda3-latest-Linux-x86_64.sh
   conda init
 ```
 
-7. Message is displayed when installation is complete. 
+6. Message is displayed when installation is complete. 
 
-8. Add the following line to your .cshrc file:
+7. Add the following line to your .cshrc file:
 ```
 source /home/sbarc/students/username/miniconda3/etc/profile.d/conda.csh 
 ```
    * Replace **</home/sbarc/students/username>** with the path to your install location.
 
-9. Close the terminal and open a new window for the installation to take effect.
+8. Close the terminal and open a new window for the installation to take effect.
    * Test your installation:
 ```conda list```
     
+#### Clone the Pyclivac Repository
+
+1. In terminal on Great, make a new directory that you would like to clone the Pyclivac Repository into. (Recommended: /home/sbarc/students/username/repos)
+
+2. Clone the Pyclivac repository by typing: 
+
+```git clone https://github.com/dlnash/pyclivac.git```
 
 #### Create a new conda environment
 Next we need to create a conda environment for pyclivac and install a kernel for JupyterHub. The following give instructions on creating an environment from a YAML file (best practice):
 
-1. create a yaml file named **pyclivac_environment.yml** that includes the following:
+1. Locate the environment file for pyclivac called **pyclivac_environment.yml** that includes the following:
 
 ```
 name: pyclivac
@@ -94,5 +98,14 @@ python -m ipykernel install --user --name pyclivac --display-name "Python (pycli
 
 The --name value is used by Jupyter internally. These commands will overwrite any existing kernel with the same name. --display-name is what you see in the notebook menus.
 
-When you use Jupyter Hub you will need to change the default kernel for the notebook you are using by selecting Kernel - Change Kernel - Python (pyclivac).
+
+#### Use JupyterHub on Great
+1. Log on to [great through the JupyterHub](https://great.eri.ucsb.edu:8004/)
+  * If you are not connected to the ERI network, you must connect with the VPN before you can login. 
+
+2. Open a new Jupyter Notebook by going to "New" and then selecting "Python (pyclivac)" (under Notebook).
+
+     * You can also access terminal in JupyterHub by going to "New" and then selecting "Terminal.
+
+     * When you use Jupyter Hub with any of the notebooks from the Pyclivac repository, you will need to change the default kernel for the notebook you are using by selecting Kernel - Change Kernel - Python (pyclivac).
 
