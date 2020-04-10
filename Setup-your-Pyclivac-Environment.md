@@ -1,47 +1,49 @@
-#### Installing Miniconda on Great
+### Installing Miniconda on Great
 
-1. Open terminal (through fastX or use SSH to logon to Great).
-2. Download the Miniconda installer for Linux: ["Miniconda Linux 64-bit" with Python 3.7](https://docs.conda.io/en/latest/miniconda.html) by typing the following in your terminal.
+**1. Open terminal (through fastX or use SSH to logon to Great).**  
+
+**2. Download the Miniconda installer for Linux**  
+Download ["Miniconda Linux 64-bit" with Python 3.7](https://docs.conda.io/en/latest/miniconda.html) by typing the following in your terminal:
  ```
 curl -O https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 ```
-3. Install miniconda by typing the following into your terminal: 
+
+**3. Install miniconda by typing the following into your terminal:** 
 ```
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
    * Include "bash" regardless of whether or not you are using the Bash shell
-   * If you did not download the installer to your Downloads directory, replace **~/Downloads** with the path to the file you downloaded.
+   * If you did not download the installer to your Downloads directory, replace `~/Downloads` with the path to the file you downloaded.
    * Follow prompts on installer screens. Scroll down and enter 'yes' to accept the license terms.
 
-4. When prompted to accept or change the default install location, you can specify the install location. For example, to change the install location to your sbarc directory (recommended?), enter the following:
+**4. Specify the install location**  
+When prompted to accept or change the default install location, you change the location to your sbarc directory (recommended) by typing:
 ```
-/home/sbarc/students/username/miniconda3 
+/home/sbarc/students/<your_username>/miniconda3 
 ```
-
-   * Replace **username** with your username
-
+   * Replace `your_username` with your username 
     
-5. Prompt to run conda init (y/n):
-   * 'yes' : conda will modify your shell scripts (recommended?)
+**5. Prompt to run conda init (y/n):** 
+   * 'yes' : conda will modify your shell scripts (recommended)
    * 'no' : conda will not modify shell scripts. You can initialize later (after the installation process) by running the following commands:
 ```
   source <path/to/conda>/bin/activate
   conda init
 ```
 
-6. Message is displayed when installation is complete. 
+**6. Message is displayed when installation is complete.** 
 
-7. Add the following line to your .cshrc file:
+**7. Add the following line to your `.cshrc` file:** 
 ```
 source /home/sbarc/students/username/miniconda3/etc/profile.d/conda.csh 
 ```
-   * Replace **</home/sbarc/students/username>** with the path to your install location.
+   * Replace `</home/sbarc/students/username>` with the path to your install location.
 
-8. Close the terminal and open a new window for the installation to take effect.
+**8. Close the terminal and open a new window for the installation to take effect.** 
    * Test your installation:
 ```conda list```
     
-#### Clone the Pyclivac Repository
+### Clone the Pyclivac Repository
 1. Create your [github](github.com) account or login to your existing one. If you are a student, you are elgible for the [Github Student Developer Pack](https://education.github.com/pack), which gives you access to a Free Github Pro account while you are a student. 
 
 2. In terminal on Great, make a new directory that you would like to clone the Pyclivac Repository into. (Recommended: /home/sbarc/students/username/repos)
