@@ -13,7 +13,6 @@ curl -O https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
    * Include "bash" regardless of whether or not you are using the Bash shell
-   * If you did not download the installer to your Downloads directory, replace `~/Downloads` with the path to the file you downloaded.
    * Follow prompts on installer screens. Scroll down and enter 'yes' to accept the license terms.
 
 **4. Specify the install location**  
