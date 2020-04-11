@@ -48,11 +48,13 @@ source /home/sbarc/students/username/miniconda3/etc/profile.d/conda.csh
 **1. Create your [github](github.com) account or login to your existing one.**  
 If you are a student, you are elgible for the [Github Student Developer Pack](https://education.github.com/pack), which gives you access to a Free Github Pro account while you are a student. 
 
-2. In terminal on Great, make a new directory that you would like to clone the Pyclivac Repository into. (Recommended: /home/sbarc/students/username/repos)
+**2. In terminal on Great, make a new directory that you would like to clone the Pyclivac Repository into.**  
+(Recommended: `/home/sbarc/students/username/repos`)
 
-3. Clone the Pyclivac repository: 
+**3. Clone the Pyclivac repository:**  
 
 ```git clone https://github.com/dlnash/pyclivac.git```
+
 
 ### Create a new conda environment
 Next we need to create a conda environment for pyclivac and install a kernel for JupyterHub. The following give instructions on creating an environment from a YAML file (best practice):
@@ -94,17 +96,16 @@ dependencies:
 ```conda activate pyclivac ```
 
 
-#### Install Python Kernel for Jupyter Notebook
+### Install Python Kernel for Jupyter Notebook
 
-1. Install Kernel named "Python (pyclivac)" for JupyterHub
+**1. Install Kernel named "Python (pyclivac)" for JupyterHub** 
 ```
 python -m ipykernel install --user --name pyclivac --display-name "Python (pyclivac)"
 ```
-
 The --name value is used by Jupyter internally. These commands will overwrite any existing kernel with the same name. --display-name is what you see in the notebook menus.
 
 
-#### Use JupyterHub on Great
+### Use JupyterHub on Great
 1. Log on to [great through the JupyterHub](https://great.eri.ucsb.edu:8004/)
   * If you are not connected to the ERI network, you must connect with the VPN before you can login. 
 
