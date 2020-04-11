@@ -16,7 +16,7 @@ bash Miniconda3-latest-Linux-x86_64.sh
    * Follow prompts on installer screens. Scroll down and enter 'yes' to accept the license terms.
 
 **4. Specify the install location**  
-When prompted to accept or change the default install location, you change the location to your sbarc directory (recommended) by typing:
+When prompted to accept or change the default install location, it is recommended that you change the install location to your `sbarc` directory: 
 ```
 /home/sbarc/students/<your_username>/miniconda3 
 ```
@@ -40,10 +40,13 @@ source /home/sbarc/students/username/miniconda3/etc/profile.d/conda.csh
 
 **8. Close the terminal and open a new window for the installation to take effect.** 
    * Test your installation:
-```conda list```
+```conda info```
     
+
 ### Clone the Pyclivac Repository
-1. Create your [github](github.com) account or login to your existing one. If you are a student, you are elgible for the [Github Student Developer Pack](https://education.github.com/pack), which gives you access to a Free Github Pro account while you are a student. 
+
+**1. Create your [github](github.com) account or login to your existing one.**  
+If you are a student, you are elgible for the [Github Student Developer Pack](https://education.github.com/pack), which gives you access to a Free Github Pro account while you are a student. 
 
 2. In terminal on Great, make a new directory that you would like to clone the Pyclivac Repository into. (Recommended: /home/sbarc/students/username/repos)
 
@@ -51,10 +54,10 @@ source /home/sbarc/students/username/miniconda3/etc/profile.d/conda.csh
 
 ```git clone https://github.com/dlnash/pyclivac.git```
 
-#### Create a new conda environment
+### Create a new conda environment
 Next we need to create a conda environment for pyclivac and install a kernel for JupyterHub. The following give instructions on creating an environment from a YAML file (best practice):
 
-1. Locate the environment file for pyclivac called **pyclivac_environment.yml** that includes the following:
+**1. Locate the environment file for pyclivac called **pyclivac_environment.yml** that includes the following:** 
 
 ```
 name: pyclivac
@@ -80,13 +83,13 @@ dependencies:
   - jupyter
 ```
 
-2. Create a new environment from **pyclivac_environment.yml**:
+**2. Create a new environment from `pyclivac_environment.yml`:**  
 
 ```conda env create -f pyclivac_environment.yml ```
 
-The first line of the **.yml** file sets the environment's name.
+  * The first line of the YAML file sets the environment's name.
 
-3. Activate the new environment:
+**3. Activate the new environment:**  
 
 ```conda activate pyclivac ```
 
