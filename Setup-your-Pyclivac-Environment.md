@@ -98,20 +98,19 @@ dependencies:
 
 ### Install Python Kernel for Jupyter Notebook
 
-**1. Install Kernel named "Python (pyclivac)" for JupyterHub** 
+Install Kernel named "Python (pyclivac)" for JupyterHub
 ```
 python -m ipykernel install --user --name pyclivac --display-name "Python (pyclivac)"
 ```
-The --name value is used by Jupyter internally. These commands will overwrite any existing kernel with the same name. --display-name is what you see in the notebook menus.
+The `--name` value is used by Jupyter internally. These commands will overwrite any existing kernel with the same name. `--display-name` is what you see in the notebook menus.
 
 
 ### Use JupyterHub on Great
-1. Log on to [great through the JupyterHub](https://great.eri.ucsb.edu:8004/)
+**1. Log on to [great through the JupyterHub](https://great.eri.ucsb.edu:8004/)** 
   * If you are not connected to the ERI network, you must connect with the VPN before you can login. 
 
-2. Open a new Jupyter Notebook by going to "New" and then selecting "Python (pyclivac)" (under Notebook).
+**2. Open a new Jupyter Notebook by going to "New" and then selecting "Python (pyclivac)" (under Notebook).**
+  * You can also access terminal in JupyterHub by going to "New" and then selecting "Terminal.
 
-     * You can also access terminal in JupyterHub by going to "New" and then selecting "Terminal.
-
-     * When you use Jupyter Hub with any of the notebooks from the Pyclivac repository, you will need to change the default kernel for the notebook you are using by selecting Kernel - Change Kernel - Python (pyclivac).
+  * When you use Jupyter Hub with any of the notebooks from the Pyclivac repository, you will need to change the default kernel for the notebook you are using by selecting Kernel - Change Kernel - Python (pyclivac).
 
