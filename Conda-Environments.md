@@ -44,7 +44,7 @@ It is recommended to use YAML files for creating and updating your additional en
 ```
 conda env list
 ```
-This command will print a list of all your conda environments (base and additional). The active environment will be marked with a *.
+This command will print a list of all your conda environments (base and additional). The active environment will be marked with an asterisk (*).
 
 #### Activating and deactivating environments
 - The base environment is typically activated by default when you open a new terminal window. To activate an additional environment (e.g. `pyclivac`):  
@@ -96,3 +96,5 @@ To update a single package in the **active** environment:
 
 
 ## References
+- Conda user guide: Managing Environments (https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html#managing-environments)  
+- "Why You Need Python Environments and How to Manage Them with Conda" (https://www.freecodecamp.org/news/why-you-need-python-environments-and-how-to-manage-them-with-conda-85f155f4353c/)  
