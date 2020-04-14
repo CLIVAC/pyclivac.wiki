@@ -12,20 +12,18 @@ The conda package manager can be installed using either the `Anaconda` distribut
 `Miniconda` is generally the preferred installer because it minimizes the time and space needed for installation and limits possible conflicts between packages. See the "Setup your Pyclivac Environment" page for instructions on installing Miniconda on `great.eri.ucsb.edu`.  
 
 #### Conda basics
-To verify conda installation: `conda info`   
-To update conda:  `conda update conda`
+To verify conda installation: 
+```conda info```   
+To update conda:  
+```conda update conda```
 
 ## Environments, Packages, and Channels
-- **Packages:** ...
-- **Channels:** ...
+- **Packages:** third party libraries such as numpy, matplotlib, and pandas. Packages are also known as _dependencies_
+- **Channels:** 
 - **Environments:** ...
 
-#### Why use conda environments?
-...
-
-#### Base Environment and Additional Environments
-...
-
+#### Base and Additional Environments
+Miniconda sets up two things: conda (the package manager) and the base environment. The base environment contains a certain version of Python and some basic packages. Later, you can create additional environments (such as the pyclivac environment) that may contain different versions of Python and collection of packages. You can create as many additional environments as you want, and name them whatever you want. 
 
 ## Managing Environments
 
