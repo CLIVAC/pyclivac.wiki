@@ -1,5 +1,5 @@
 ## What is Conda?
-*Conda* is a package and environment manager, which is used to:
+Conda is a package and environment manager, which is used to:
 
 - install Python packages on your computer;
 - create and manage multiple Python environments, each containing a different set of packages.
@@ -89,7 +89,7 @@ To update a single package in the **active** environment:
 
 
 
-#### Best practices
+## Best practices
 - Keep your base environment clean -- only install new packages in additional environments.
 - **Never** delete your base environment.
 - Keep your `.yml` files organized. These files can be stored anywhere on your computer (conda only uses them when you tell it to). For example, I've created a `conda-envs` folder in my home directory where I maintain current versions of my environment files. It is also useful to develop a naming convention for these files. 
