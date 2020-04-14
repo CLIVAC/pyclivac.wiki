@@ -6,7 +6,10 @@
 
 
 #### Anaconda vs. Miniconda
-...
+The conda package manager can be installed using either the `Anaconda` distribution or the `Miniconda` distribution; however, there are several key differences between the two installations.  
+- `Anaconda` installs over 150 pre-configured Python packages (many of which will not be used). It also installs Anaconda Navigator (a GUI tool) and several other tools that you will likely never use.  
+- `Miniconda` is a slimmed down version of Anaconda that only contains the conda package manager and the Python base environment (i.e., the root environment).  
+`Miniconda` is generally the preferred installer because it minimizes the time and space needed for installation and limits possible conflicts between packages. See the "Setup your Pyclivac Environment" page for instructions on installing Miniconda on `great.eri.ucsb.edu`.  
 
 #### Conda basics
 To verify conda installation: `conda info`   
