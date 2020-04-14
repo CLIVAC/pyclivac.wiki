@@ -26,7 +26,7 @@ Other benefits of using environments:
 
 ## Managing Environments
 
-#### Conda basics
+### Conda basics
 
 - To get a detailed list about the current conda environment (conda version, Python version, active environment, environment directories directories, etc.):  
 ```conda info```  
@@ -34,7 +34,7 @@ Other benefits of using environments:
 - To update to the latest version of conda:  
 ```conda update conda```  
 
-#### Create a new environment
+### Create a new environment
 It is recommended to use YAML files for creating and updating your additional environments. A YAML is a text file with a `.yml` extension. There are three parts to the yml file:
 1) **Environment name**
 2) **Channels:** this list tells conda where to look for packages. Channels can be thought of as separate online repositories of packages. It is highly recommended to use the `conda-forge` channel over the default channels. 
@@ -46,7 +46,7 @@ conda env list
 ```
 This command will print a list of all your conda environments (base and additional). The active environment will be marked with an asterisk (*).
 
-#### Activating and deactivating environments
+### Activating and deactivating environments
 - The base environment is typically activated by default when you open a new terminal window. To activate an additional environment (e.g. `pyclivac`):  
 ```conda activate pyclivac```  
 
@@ -56,7 +56,7 @@ This command will print a list of all your conda environments (base and addition
 - To deactivate your current environment and return the base environment:  
 ```conda deactivate```  
 
-#### Updating an environment
+### Updating an environment
 To update an environment if you need to update a package or add a new package to an environment, do the following:
 
 1. If adding a new package to your environment, edit your **pyclivac_environment.yml** file
@@ -82,10 +82,10 @@ conda env update -n pyclivac --file pyclivac_environment.yml
 To update a single package in the **active** environment:
 ```conda update <package_name>```  
 
-#### Deleting an environment
+### Deleting an environment
 
 
-#### Changing the command prompt
+### Changing the command prompt
 
 
 
