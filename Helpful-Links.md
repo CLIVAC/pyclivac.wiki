@@ -15,3 +15,11 @@ This page contains some helpful links for learning python for climate science. I
 ### Other helpful links
 
 [Climate Python Examples](https://climate-cms.org/)
+
+[Python Modules](https://www.codementor.io/kaushikpal/user-defined-functions-in-python-8s7wyc8k2)
+
+[Python Modules](https://www.datacamp.com/community/tutorials/modules-in-python)
+
+[Python Modules](https://www.codementor.io/waseem599/python-modules-all-you-need-to-know-v1rvvdbt7)
+
+[Markdown Tutorial](https://www.markdowntutorial.com/lesson/)
