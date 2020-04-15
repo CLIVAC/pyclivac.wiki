@@ -23,10 +23,9 @@ Learning to code Python can be challenging. We wanted to create an environment t
 
 ### Tools
 
-- Python
-- Conda
-- Jupyter notebook
-- Git (pyclivac repository)
+- **Python**: a programming language  
+- **Conda**: a package manager that allows you to install/update Python and additional packages. Also used for creating and managing Python environments.  
+- **Jupyter notebook**: an interactive "notebook" environment for writing and executing code.  
 
 ### Data
 
