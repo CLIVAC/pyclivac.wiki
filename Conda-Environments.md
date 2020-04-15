@@ -37,8 +37,8 @@ Other benefits of using environments:
 ### Create a new environment
 It is recommended to use YAML files for creating and updating your additional environments. A YAML is a text file with a `.yml` extension. There are three parts to the yml file:
 1) **Environment name**
-2) **Channels:** this list tells conda where to look for packages. Channels can be thought of as separate online repositories of packages. It is highly recommended to use the `conda-forge` channel over the default channels. 
-3) **Dependencies:** third party libraries or packages such as `numpy`, `matplotlib`, and `pandas`. For each dependency listed, conda will download that package as well as its dependencies. One of the greatest strengths of conda is its "behind-the-scenes" handling of dependency issues.
+2) **Channels:** this tells conda where to look for packages. It is highly recommended to use the `conda-forge` channel over the default channels. 
+3) **Dependencies:** third party libraries or packages such as `numpy`, `matplotlib`, and `pandas`.
 
 #### List your environments
 ```
