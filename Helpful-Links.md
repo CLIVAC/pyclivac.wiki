@@ -12,6 +12,8 @@ This page contains some helpful links for learning python for climate science. I
 
 [Cartopy](https://scitools.org.uk/cartopy/docs/latest/)
 
+[Axes Grid and Panel Plots](https://matplotlib.org/mpl_toolkits/axes_grid/users/overview.html)
+
 ### Other helpful links
 
 [Climate Python Examples](https://climate-cms.org/)
