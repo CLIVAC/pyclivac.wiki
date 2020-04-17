@@ -34,7 +34,7 @@ Other benefits of using environments:
 ```
 conda info
 ```  
-    Also returns information about the active environment, Python version, etc.  
+Also returns information about the active environment, Python version, etc.  
   
   
 - **To list all of your conda environments:**  
