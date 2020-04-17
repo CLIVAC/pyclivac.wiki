@@ -2,13 +2,19 @@
 
 **1. Open terminal (through fastX or use SSH to logon to Great).**  
 
-**2. Download the Miniconda installer for Linux**  
+**2. Switch to your `sbarc` directory.
+
+``` cd /home/sbarc/students/<your_username> ```
+
+* Replace `your_username` with your username.
+
+**3. Download the Miniconda installer for Linux**  
 Download ["Miniconda Linux 64-bit" with Python 3.7](https://docs.conda.io/en/latest/miniconda.html) by typing the following in your terminal:
  ```
 curl -O https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 ```
 
-**3. Install miniconda by typing the following into your terminal:** 
+**4. Install miniconda by typing the following into your terminal:** 
 ```
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
@@ -32,11 +38,12 @@ When prompted to accept or change the default install location, it is recommende
 
 **6. Message is displayed when installation is complete.** 
 
-**7. Add the following line to your `.cshrc` file:** 
+**7. Add the following line to your `~/.cshrc` file:** 
 ```
 source /home/sbarc/students/username/miniconda3/etc/profile.d/conda.csh 
 ```
    * Replace `</home/sbarc/students/username>` with the path to your install location.
+   * Note: You can edit your ~/.cshrc file with vim, emacs, nano, or whatever text editor you prefer.
 
 **8. Close the terminal and open a new window for the installation to take effect.** 
    * Test your installation:
