@@ -1,6 +1,7 @@
-**Team**: Tessa Montini and Deanna Nash
 
 <a href="https://raw.githubusercontent.com/dlnash/pyclivac/master/sample-data/images/pyclivac_logo.png"><img src="https://raw.githubusercontent.com/dlnash/pyclivac/master/sample-data/images/pyclivac_logo.png" align="left" width="250" ></a>
+
+**Team**: Tessa Montini and Deanna Nash
 
 ## About Us
 Pyclivac was created to help aid graduate students who study climate variations and changes to learn how to code in python. Pyclivac offers routines that help simplify climate plots and analysis techniques in a way that new users can understand and utilize to learn python for climate science.
