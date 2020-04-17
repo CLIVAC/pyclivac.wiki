@@ -17,14 +17,15 @@ The conda package manager can be installed using either the `Anaconda` distribut
 Miniconda sets up two things: **conda** (the package manager) and the **base environment**. The base environment contains a certain version of Python and some basic packages. Later, you can create **additional environments** (such as the `pyclivac` environment) that contain different sets of packages and/or a different version of Python.
 
 #### Why use conda environments?
-Conda environments provide a way to manage dependency conflicts between third-party packages, which can become a major issue when working with Python. Because each additional environment is independent, you can make changes to one environment without messing up another. This means that you can install a new package or update Python in one environment without "breaking" your installation for all of your scripts.
+Conda environments provide a way to manage dependency conflicts between third-party packages, which can become a major issue when working with Python. With conda, you can create separate environments to access different versions of Python and/or different packages. Environments are independent from each other, so making a change in one environment will not affect or "mess up" your other environments. This means that you can install or update a package in one environment without breaking other installations or scripts that rely on an older version. 
 
 When getting started with Python, you can just use the `pyclivac` environment as your main working environment. However, it's common for programmers to create a new environment for each project they work on. For example, you may decide to create a separate environment for each chapter of your dissertation.  
 
 Other benefits of using environments:  
 - collaborating with others  
 - making your work reproducible  
-- reusing scripts or code after some time  
+- running older scripts/code
+
 
 ## Managing Environments
 
@@ -52,12 +53,27 @@ conda list
 
 ### Create a new environment
 
-It is recommended to use YAML files for creating and updating your additional environments. A YAML is simply a text file with a `.yml` extension. There are three parts to the `.yml` file:
+It is recommended to use YAML files for creating and updating your additional environments. A YAML file is a text file that contains a list of packages you want in the new environment and which channels to prioritize downloading them from. Here's an example of a simple `.yml` file:
+```
+name: env_name
+channels:
+  - conda-forge
+  - defaults  
+dependencies:
+  - python=3.7
+  - numpy
+  - matplotlib
+  - pip
+  - pip:
+    - some-package
+```
+
+There are three parts of the `.yml` file:
 1) **Name:** the name of your environment.
 2) **Channels:** this tells conda where to look for packages. It is generally recommended to use the `conda-forge` channel.
-3) **Dependencies:** a list of all the third party packages that you want in your new environment (e.g., `numpy`, `matplotlib`, `pandas`).
+3) **Dependencies:** a list of all the third party packages that you want in your new environment (e.g., `numpy`, `matplotlib`, `pandas`). If package is not available through conda, then you can add it under `pip` (e.g. `some-package`).
 
-To create an environment from a YAML file (`environment.yml`):  
+To create an environment from the YAML file (`environment.yml`):  
 ```
 conda env create -f environment.yml
 ```  
@@ -80,24 +96,11 @@ conda deactivate
 ```  
 
 ### Updating an environment
-To update an environment if you need to update a package or add a new package to an environment, do the following:
-
-1. If adding a new package to your environment, edit your **pyclivac_environment.yml** file
-   * If package is not available through conda or conda-forge, add the package in the following way:
-```
-name: env_name
-channels:
-  - conda-forge
-  - defaults  
-dependencies:
-  - python=3.7
-  - pip
-  - pip:
-    - packagename
-```
-2. Save and close your **.yml** file. 
-
-3. Update the environment based on the **.yml** file by running in the terminal (make sure you are in your base environment before updating). 
+You may need to update your environment for a variety of reasons. For example, it may be the case that:
+* one of your packages just released a new version 
+* you need to add a new package
+* you have found a better package and no longer need the older package (add new dependency and remove old dependency). 
+If any of these occur, all you need to do is update the contents of your .yml file accordingly and then run the following command (must be in the same directory as the .yml file):
 ```
 conda env update -n pyclivac --file pyclivac_environment.yml
 ```
@@ -114,3 +117,4 @@ To update a single package in the **active** environment:
 ## References
 - Conda user guide: Managing Environments (https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html#managing-environments)  
 - "Why You Need Python Environments and How to Manage Them with Conda" (https://www.freecodecamp.org/news/why-you-need-python-environments-and-how-to-manage-them-with-conda-85f155f4353c/)  
+- https://towardsdatascience.com/environment-management-with-conda-python-2-3-b9961a8a5097
