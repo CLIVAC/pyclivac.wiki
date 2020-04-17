@@ -34,20 +34,20 @@ conda info
 ```  
 Also returns information about the active environment, Python version, etc.  
 
-**To list all of your conda environments:**  
+- **To list all of your conda environments:**  
 ```
 conda env list
 ```  
-The active environment will be marked with an asterisk (*).
+  The active environment will be marked with an asterisk (*).
 
 **To list all of the installed packages** in the currently active environment:  
 ```
 conda list
 ```  
-Returns a list of package names, along with their version numbers and the channel that each was installed from.
 
 
 ### Create a new environment
+
 It is recommended to use YAML files for creating and updating your additional environments. A YAML is simply a text file with a `.yml` extension. There are three parts to the `.yml` file:
 1) **Name:** the name of your environment.
 2) **Channels:** this tells conda where to look for packages. It is generally recommended to use the `conda-forge` channel.
@@ -59,6 +59,7 @@ conda env create -f environment.yml
 ```  
 
 ### Activating and deactivating environments
+
 - The base environment is typically activated by default when you open a new terminal window. To activate an additional environment (e.g. `pyclivac`):  
 ```
 conda activate pyclivac
