@@ -30,19 +30,21 @@ Other benefits of using environments:
 
 ### Conda basics
 
-**To verify conda installation** and check the version number:   
+- **To verify conda installation** and check the version number:   
 ```
 conda info
 ```  
 Also returns information about the active environment, Python version, etc.  
-
+  
+  
 - **To list all of your conda environments:**  
 ```
 conda env list
-```  
-  The active environment will be marked with an asterisk (*).
+```
+The active environment will be marked with an asterisk (*).  
 
-**To list all of the installed packages** in the currently active environment:  
+
+- **To list all of the installed packages** in the currently active environment:  
 ```
 conda list
 ```  
