@@ -28,19 +28,19 @@ Other benefits of using environments:
 
 ### Conda basics
 
-- To verify conda installation and check the version:   
+**To verify conda installation** and check the version number:   
 ```
 conda info
 ```  
 Also returns information about the active environment, Python version, etc.  
 
-- To list all of your conda environments:  
+**To list all of your conda environments:**  
 ```
 conda env list
 ```  
 The active environment will be marked with an asterisk (*).
 
-- To list all of the installed packages in the currently active environment:  
+**To list all of the installed packages** in the currently active environment:  
 ```
 conda list
 ```  
@@ -60,13 +60,19 @@ conda env create -f environment.yml
 
 ### Activating and deactivating environments
 - The base environment is typically activated by default when you open a new terminal window. To activate an additional environment (e.g. `pyclivac`):  
-```conda activate pyclivac```  
+```
+conda activate pyclivac
+```  
 
 - To switch from `pyclivac` to another environment named `wrf-py`:  
-```conda activate wrf-py```  
+```
+conda activate wrf-py
+```  
 
 - To deactivate your current environment and return the base environment:  
-```conda deactivate```  
+```
+conda deactivate
+```  
 
 ### Updating an environment
 To update an environment if you need to update a package or add a new package to an environment, do the following:
@@ -96,8 +102,7 @@ To update a single package in the **active** environment:
 
 
 ## Best practices
-- Keep your base environment clean (only install new packages in additional environments).
-- **Never** delete your base environment.
+- Keep your base environment clean (only install new packages in additional environments). Also, _never_ delete your base environment.
 - Keep your `.yml` files organized. These files can be stored anywhere on your computer (conda only uses them when you tell it to). For example, I've created a `conda-envs` folder in my home directory where I maintain current versions of my environment files.
 
 
