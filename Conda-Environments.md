@@ -9,10 +9,12 @@ Conda is a package and environment manager, which is used to:
 The conda package manager can be installed using either the `Anaconda` distribution or the `Miniconda` distribution; however, there are several key differences between the two installations.  
 - `Anaconda` installs over 150 pre-configured Python packages (many of which will not be used). It also installs Anaconda Navigator (a GUI tool) and several other tools that you will likely never use.  
 - `Miniconda` is a slimmed down version of Anaconda that only contains the conda package manager and the Python base environment (i.e., the root environment).  
+
 `Miniconda` is generally the preferred installer because it minimizes the time and space needed for installation and limits possible conflicts between packages. See the "Setup your Pyclivac Environment" page for instructions on installing Miniconda on `great.eri.ucsb.edu`.  
 
+
 #### Base and Additional Environments
-Miniconda sets up two things: **conda** (the package manager) and the **base environment**. The base environment contains a certain version of Python and some basic packages. Later, you can create **additional environments** (such as the `pyclivac` environment) that may contain different versions of Python and a different sets or versions of packages. You can create as many additional environments as you want, and name them whatever you want. 
+Miniconda sets up two things: **conda** (the package manager) and the **base environment**. The base environment contains a certain version of Python and some basic packages. Later, you can create **additional environments** (such as the `pyclivac` environment) that contain different sets of packages and/or a different version of Python.
 
 #### Why use conda environments?
 Conda environments provide a way to manage dependency conflicts between third-party packages, which can become a major issue when working with Python. Because each additional environment is independent, you can make changes to one environment without messing up another. This means that you can install a new package or update Python in one environment without "breaking" your installation for all of your scripts.
