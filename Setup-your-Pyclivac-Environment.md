@@ -2,7 +2,7 @@
 
 **1. Open terminal (through fastX or use SSH to logon to Great).**  
 
-**2. Switch to your `sbarc` directory.
+**2. Switch to your `sbarc` directory.**
 
 ``` cd /home/sbarc/students/<your_username> ```
 
