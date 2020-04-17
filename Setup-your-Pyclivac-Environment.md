@@ -57,7 +57,7 @@ If you are a student, you are elgible for the [Github Student Developer Pack](ht
 
 
 ### Create a new conda environment
-Next we need to create a conda environment for pyclivac and install a kernel for JupyterHub. The following give instructions on creating an environment from a YAML file (best practice):
+Next we need to create a conda environment for pyclivac which will allow us to install packages that will be used for our python scripts. The following give instructions on creating an environment from a YAML file (best practice):
 
 **1. Locate the environment file for pyclivac called **pyclivac_environment.yml** that includes the following:** 
 
@@ -98,7 +98,8 @@ dependencies:
 
 ### Install Python Kernel for Jupyter Notebook
 
-Install Kernel named "Python (pyclivac)" for JupyterHub
+Now we will install a Kernel named "Python (pyclivac)" for JupyterHub. The kernel provides the programming language support in Jupyter and allows you to run cells within a notebook. We will create a kernel that uses our pyclivac conda environment as the programming language. 
+
 ```
 python -m ipykernel install --user --name pyclivac --display-name "Python (pyclivac)"
 ```
@@ -112,5 +113,5 @@ The `--name` value is used by Jupyter internally. These commands will overwrite 
 **2. Open a new Jupyter Notebook by going to "New" and then selecting "Python (pyclivac)" (under Notebook).**
   * You can also access terminal in JupyterHub by going to "New" and then selecting "Terminal.
 
-  * When you use Jupyter Hub with any of the notebooks from the Pyclivac repository, you will need to change the default kernel for the notebook you are using by selecting Kernel - Change Kernel - Python (pyclivac).
+  * When you use Jupyter Hub with any of the notebooks from the Pyclivac repository, you can change the default kernel for the notebook you are using by selecting Kernel - Change Kernel - Python (pyclivac).
 
