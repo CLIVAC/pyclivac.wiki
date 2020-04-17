@@ -17,7 +17,7 @@ Miniconda sets up two things: **conda** (the package manager) and the **base env
 #### Why use conda environments?
 Conda environments provide a way to manage dependency conflicts between third-party packages, which can become a major issue when working with Python. Because each additional environment is independent, you can make changes to one environment without messing up another. This means that you can install a new package or update Python in one environment without "breaking" your installation for all of your scripts.
 
-When getting started with Python, it is fine to use the `pyclivac` environment as your main "working" environment. However, it is common for programmers to create a new environment for each project they work on. For example, you may create a separate environment for each chapter of your dissertation.  
+When getting started with Python, you can just use the `pyclivac` environment as your main working environment. However, it's common for programmers to create a new environment for each project they work on. For example, you may decide to create a separate environment for each chapter of your dissertation.  
 
 Other benefits of using environments:  
 - collaborating with others  
@@ -28,29 +28,35 @@ Other benefits of using environments:
 
 ### Conda basics
 
-- To verify conda is installed and check version number:   
-```conda info```  
-Also lists the active environment, Python version, etc.  
+- To verify conda installation and check the version:   
+```
+conda info
+```  
+Also returns information about the active environment, Python version, etc.  
 
 - To list all of your conda environments:  
-```conda env list```  
+```
+conda env list
+```  
 The active environment will be marked with an asterisk (*).
 
 - To list all of the installed packages in the currently active environment:  
-```conda list```  
+```
+conda list
+```  
 Returns a list of package names, along with their version numbers and the channel that each was installed from.
 
 
 ### Create a new environment
-It is recommended to use YAML files for creating and updating your additional environments. A YAML is a text file with a `.yml` extension. There are three parts to the yml file:
-1) **Name:** the name of your environment. You will
-2) **Channels:** this tells conda where to look for packages. It is highly recommended to use the `conda-forge` channel over the default channels. 
-3) **Dependencies:** a list of all the third party packages (e.g., `numpy`, `matplotlib`, `pandas`, etc.) that you want in your new environment.
+It is recommended to use YAML files for creating and updating your additional environments. A YAML is simply a text file with a `.yml` extension. There are three parts to the `.yml` file:
+1) **Name:** the name of your environment.
+2) **Channels:** this tells conda where to look for packages. It is generally recommended to use the `conda-forge` channel.
+3) **Dependencies:** a list of all the third party packages that you want in your new environment (e.g., `numpy`, `matplotlib`, `pandas`).
 
 To create an environment from a YAML file (`environment.yml`):  
-```conda env create -f environment.yml```  
-
-
+```
+conda env create -f environment.yml
+```  
 
 ### Activating and deactivating environments
 - The base environment is typically activated by default when you open a new terminal window. To activate an additional environment (e.g. `pyclivac`):  
@@ -90,9 +96,9 @@ To update a single package in the **active** environment:
 
 
 ## Best practices
-- Keep your base environment clean -- only install new packages in additional environments.
+- Keep your base environment clean (only install new packages in additional environments).
 - **Never** delete your base environment.
-- Keep your `.yml` files organized. These files can be stored anywhere on your computer (conda only uses them when you tell it to). For example, I've created a `conda-envs` folder in my home directory where I maintain current versions of my environment files. It is also useful to develop a naming convention for these files. 
+- Keep your `.yml` files organized. These files can be stored anywhere on your computer (conda only uses them when you tell it to). For example, I've created a `conda-envs` folder in my home directory where I maintain current versions of my environment files.
 
 
 ## References
