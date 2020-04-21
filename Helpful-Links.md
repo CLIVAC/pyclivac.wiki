@@ -2,6 +2,15 @@
 
 This page contains some helpful links for learning python for climate science. It is not a comprehensive list.
 
+### Getting Started with Python
+
+[Python Like You Mean It](https://www.pythonlikeyoumeanit.com/intro.html)  
+- Module 2: [The Essentials of Python](https://www.pythonlikeyoumeanit.com/module_2.html)  
+- Module 3: [The Essentials of Numpy](https://www.pythonlikeyoumeanit.com/module_3.html)  
+
+[Unidata Python Training](https://unidata.github.io/python-training/)  
+
+
 ### Package Documentation
 
 [Numpy](https://numpy.org/devdocs/)
