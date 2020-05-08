@@ -10,7 +10,7 @@ This page contains some helpful links for learning python for climate science. I
 
 [Unidata Python Training](https://unidata.github.io/python-training/)  
 
-
+[Introduction to Python in Earth and Environmental Sciences](https://earth-env-data-science.github.io/intro.html)
 ### Package Documentation
 
 [Numpy](https://numpy.org/devdocs/)
