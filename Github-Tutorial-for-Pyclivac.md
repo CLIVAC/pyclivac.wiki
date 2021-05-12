@@ -39,12 +39,10 @@ located in the root of the project directory.
 -   Install Git on your local machine. To check if Git is already
     installed, open a terminal and enter the command . For example:
 
-    ```
-
+```
 git –version 
 git version 2.21.0
-
-    ```
+```
 
     It’s recommended to use the latest version (currently 2.21.0), but
     any version after 2.0 should work just fine. If Git is not installed
