@@ -39,11 +39,12 @@ located in the root of the project directory.
 -   Install Git on your local machine. To check if Git is already
     installed, open a terminal and enter the command . For example:
 
-    <div class="bashcode">
+    ```
 
-    git –version git version 2.21.0
+git –version 
+git version 2.21.0
 
-    </div>
+    ```
 
     It’s recommended to use the latest version (currently 2.21.0), but
     any version after 2.0 should work just fine. If Git is not installed
@@ -58,34 +59,36 @@ located in the root of the project directory.
 -   Configure your identity. Open a new terminal window and enter the
     following commands:
 
-    <div class="bashcode">
+```
 
-    git config –global user.name "tessamontini" git config –global
-    user.email "tmontini@ucsb.edu"
+git config –global user.name "tessamontini" 
+git config –global user.email "tmontini@ucsb.edu"
 
-    </div>
+```
 
 -   Create a parent directory on your local machine to store all of your
-    git projects. For example: \| mkdir /home/montini/repos\|
+    git projects. For example: ``` mkdir /home/montini/repos```
 
 # Create a local git repository
 
 -   In your folder, create a new project directory called
 
-    <div class="bashcode">
+    ```
 
-    cd /home/montini/repos mkdir test-project
+    cd /home/montini/repos 
+mkdir test-project
 
-    </div>
+```
 
 -   Go into your project folder and add a local Git repository to the
     project by executing the following commands:
 
-    <div class="bashcode">
+```
 
-    cd test-project git init
+    cd test-project
+ git init
 
-    </div>
+```
 
     The command adds a new git repository to the current working
     directory. Executing this command will create a new subdirectory in
@@ -100,14 +103,14 @@ located in the root of the project directory.
 
 ## Edit your files in your current working directory
 
--   Here, we will add a new file to the test-project directory \| touch
-    testfile.txt\| At this point, files have been added and/or modified
+-   Here, we will add a new file to the test-project directory `touch
+    testfile.txt` At this point, files have been added and/or modified
     inside a folder containing a git repo. Git will notice that changes
     have been made, but it won’t officially track those changes unless
     we explicitly put them into a commit.
 
 -   Run the git status command to see modified files in the working
-    directory. \| git status\| shows you which changes have been staged,
+    directory. ` git status` shows you which changes have been staged,
     which haven’t, and which files aren’t being tracked by Git.
 
 ## Stage your changes with git add
@@ -116,11 +119,11 @@ located in the root of the project directory.
     copy of its current state, add the file to the staging environment
     using:
 
-    <div class="bashcode">
+```
 
-    git add testfile.txt git status
-
-    </div>
+    git add testfile.txt 
+git status
+```
 
 -   The result of should now show that testfile.txt has been added to
     the staged environment. Any changes to files in the staged
@@ -134,8 +137,8 @@ located in the root of the project directory.
 ## Commit staged content to the project history
 
 -   Once you’re satisfied with the staged changes, you can commit the
-    staged snapshot to project history using . \| git commit -m "Message
-    about this commit"\|
+    staged snapshot to project history using . ` git commit -m "Message
+    about this commit"`
 
 -   The saves a snapshot or version of the project’s current state into
     the committed history. The committed history contains all of the
@@ -143,7 +146,7 @@ located in the root of the project directory.
     as project checkpoints that can be viewed or reverted to at any
     time.
 
--   To view your project’s committed history: \| git log\|
+-   To view your project’s committed history: ` git log`
 
 -   lists the project’s committed history, with options to filter it and
     search for specific changes. On the other hand, shows the current
@@ -175,23 +178,23 @@ located in the root of the project directory.
 -   In your local repository, create a new connection to the remote repo
     you just created by using the command:
 
-    <div class="bashcode">
+```
 
-    cd  /repos/test-project git remote add &lt;remote\_name&gt;
-    &lt;remote\_repo\_url&gt;
+    cd  /repos/test-project
+ git remote add &lt;remote\_name&gt; &lt;remote\_repo\_url&gt;
 
-    </div>
+```
 
 -   The is simply an alias that points to the . Generally, is the alias
     used for the central, remote repository.
 
--   To view your remote connections to other repositories: \| git
-    remote\|
+-   To view your remote connections to other repositories: ` git
+    remote`
 
 ## Push your commits to the remote repository
 
 -   Use to upload the local repository content to the remote repository:
-    \| git push -u origin master\|
+   ` git push -u origin master`
 
 -   is the name of the remote repository and is the local branch
 
@@ -205,11 +208,12 @@ repository, .
 
 -   Clone an existing remote repository to your local machine using
 
-    <div class="bashcode">
+```
 
-    cd  /repos git clone &lt;repository url&gt;
+    cd  /repos 
+git clone &lt;repository url&gt;
 
-    </div>
+```
 
 -   The URL for the GitHub repo is:
     <https://github.com/dlnash/pyclivac.git>
@@ -233,24 +237,24 @@ repository, .
 
 -   to the folder on your local machine and open the file named :
 
-    <div class="bashcode">
+```
 
     cd  /repos/pyclivac emacs test.py
 
-    </div>
+```
 
 -   Add some lines of code and/or comments to , then save your changes
     and exit.
 
 -   Stage and commit your changes:
 
-    <div class="bashcode">
+```
 
     git status \# view current state of repo git add test.py \# stage
     changes git commit -m "Testing changes" \# commit changes git log \#
     view commit history
 
-    </div>
+```
 
 -   Push new commits to remote pyclivac repository using : \| git push
     origin master \|
@@ -286,14 +290,14 @@ repository, .
     synchronizing your local repository with the remote pyclivac
     repository using the preferred & method:
 
-    <div class="bashcode">
+ ```
 
     git fetch origin \# fetches data from the remote origin/master git
     status \# shows how many commits your local branch is behind, if any
     git merge origin/master \# brings your local branch up-to-date
     (merge changes)
 
-    </div>
+```
 
 -   To see what commits or changes have been added to origin/master
     BEFORE merging them into your local branch, use the following
@@ -324,24 +328,23 @@ repository, .
 -   The workflow for removing a file from a remote repository without
     deleting it from your local working directory is as follows:
 
-    <div class="bashcode">
+```
 
     git rm –cached testfile.txt git status git commit -m "removed
     testfile.txt" git push origin
 
-    </div>
+```
 
 ## Viewing old versions
 
 -   To view an earlier state of the project:
 
-    <div class="bashcode">
+```
 
     git log –oneline \# list commit IDs and descriptions git checkout
     &lt;ID&gt; \# visit earlier state of the project git checkout master
     \# return to current state of the project
-
-    </div>
+```
 
 ## Undoing commits:  <span style="color: dkgry">git reset vs. git revert</span>
 
