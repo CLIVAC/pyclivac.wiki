@@ -29,17 +29,19 @@ A repository (or *repo*) can be thought of as the storage container for
 your project. A git repository contains a working copy of all the
 project files (the *working directory*), as well as a complete copy of
 the project's version history and changes. The change history
-(*repository*) files are stored in the hidden subdirectory, which
+(*repository*) files are stored in the hidden <span style="color:grey">.git</span> subdirectory, which
 located in the root of the project directory.
 
 # Getting Started
 
 -   Install Git on your local machine. To check if Git is already
-    installed, open a terminal and enter the command . For example:
+    installed, open a terminal and enter the command <span style="color:grey">git --version</span>. For example:
 
-    `
-    git --version git version 2.21.0
-    `
+    ```
+    git --version 
+    git version 2.21.0
+    ```
+
     It's recommended to use the latest version (currently 2.21.0), but
     any version after 2.0 should work just fine. If Git is not installed
     already, or if you want to upgrade to the latest version, then you
@@ -53,35 +55,41 @@ located in the root of the project directory.
 -   Configure your identity. Open a new terminal window and enter the
     following commands:
 
-    `
+    ```
     git config --global user.name \"tessamontini\" git config --global
     user.email \"tmontini\@ucsb.edu\"
-    `
+    ```
 
 -   Create a parent directory on your local machine to store all of your
-    git projects. For example: \| mkdir /home/montini/repos\|
+    git projects. For example: 
+    
+    ```
+    mkdir /home/montini/repos
+    ```
 
 # Create a local git repository
 
 -   In your folder, create a new project directory called
 
-    `
-    cd /home/montini/repos mkdir test-project
-    `
+    ```
+    cd /home/montini/repos 
+    mkdir test-project
+    ```
 
 -   Go into your project folder and add a local Git repository to the
     project by executing the following commands:
 
-    `
-    cd test-project git init
-    `
+    ```
+    cd test-project 
+    git init
+    ```
 
-    The command adds a new git repository to the current working
+    The <span style="font-family:Courier; color:grey">git init</span> command adds a new git repository to the current working
     directory. Executing this command will create a new subdirectory in
-    . It will also create a new master branch (more on branches later).
-    Generally, is a one-time command used during the initial set-up of a
-    new repository. However, if you happen to run in an existing git
-    repo, it will not override the existing configuration.
+    <span style="font-family:Courier; color:grey">test project</span>. It will also create a new master branch (more on branches later).
+    Generally, <span style="font-family:Courier; color:grey">git init</span> is a one-time command used during the initial set-up of a
+    new repository. However, if you happen to run <span style="color:grey">git init</span> in an existing git
+    repo, it will not override the existing <span style="font-family:Courier; color:grey">.git</span> configuration.
 
 # Saving changes to the repository: the staging environment & the commit
 
@@ -90,14 +98,14 @@ located in the root of the project directory.
 
 ## Edit your files in your current working directory
 
--   Here, we will add a new file to the test-project directory \| touch
-    testfile.txt\| At this point, files have been added and/or modified
+-   Here, we will add a new file to the test-project directory ` touch
+    testfile.txt` At this point, files have been added and/or modified
     inside a folder containing a git repo. Git will notice that changes
     have been made, but it won't officially track those changes unless
     we explicitly put them into a commit.
 
 -   Run the git status command to see modified files in the working
-    directory. \| git status\| shows you which changes have been staged,
+    directory. ` git status` shows you which changes have been staged,
     which haven't, and which files aren't being tracked by Git.
 
 ## Stage your changes with git add
@@ -106,11 +114,12 @@ located in the root of the project directory.
     copy of its current state, add the file to the staging environment
     using:
 
-    `
-    git add testfile.txt git status
-    `
+    ```
+    git add testfile.txt
+    git status
+    ```
 
--   The result of should now show that testfile.txt has been added to
+-   The result of <span style="font-family:Courier; color:grey">git status</span> should now show that testfile.txt has been added to
     the staged environment. Any changes to files in the staged
     environment can be thought of as \"pending changes\", which have not
     been saved or *committed* yet.
@@ -122,8 +131,11 @@ located in the root of the project directory.
 ## Commit staged content to the project history
 
 -   Once you're satisfied with the staged changes, you can commit the
-    staged snapshot to project history using . \| git commit -m
-    \"Message about this commit\"\|
+    staged snapshot to project history using . 
+```
+ git commit -m
+    \"Message about this commit\"
+```
 
 -   The saves a snapshot or version of the project's current state into
     the committed history. The committed history contains all of the
