@@ -64,7 +64,7 @@ git config –global user.email "tmontini@ucsb.edu"
 ```
 
 -   Create a parent directory on your local machine to store all of your
-    git projects. For example: \| mkdir /home/montini/repos\|
+    git projects. For example: ` mkdir /home/montini/repos`
 
 # Create a local git repository
 
@@ -98,14 +98,14 @@ repo, it will not override the existing configuration.
 
 ## Edit your files in your current working directory
 
--   Here, we will add a new file to the test-project directory \| touch
-    testfile.txt\| At this point, files have been added and/or modified
+-   Here, we will add a new file to the test-project directory ` touch
+    testfile.txt` At this point, files have been added and/or modified
     inside a folder containing a git repo. Git will notice that changes
     have been made, but it won’t officially track those changes unless
     we explicitly put them into a commit.
 
 -   Run the git status command to see modified files in the working
-    directory. \| git status\| shows you which changes have been staged,
+    directory. ` git status` shows you which changes have been staged,
     which haven’t, and which files aren’t being tracked by Git.
 
 ## Stage your changes with git add
@@ -115,7 +115,8 @@ repo, it will not override the existing configuration.
     using:
 
 ```
-git add testfile.txt git status
+git add testfile.txt 
+git status
 ```
 
 -   The result of should now show that testfile.txt has been added to
@@ -130,8 +131,8 @@ git add testfile.txt git status
 ## Commit staged content to the project history
 
 -   Once you’re satisfied with the staged changes, you can commit the
-    staged snapshot to project history using . \| git commit -m "Message
-    about this commit"\|
+    staged snapshot to project history using . ` git commit -m "Message
+    about this commit"`
 
 -   The saves a snapshot or version of the project’s current state into
     the committed history. The committed history contains all of the
@@ -139,7 +140,7 @@ git add testfile.txt git status
     as project checkpoints that can be viewed or reverted to at any
     time.
 
--   To view your project’s committed history: \| git log\|
+-   To view your project’s committed history: ` git log`
 
 -   lists the project’s committed history, with options to filter it and
     search for specific changes. On the other hand, shows the current
@@ -181,13 +182,13 @@ git remote add &lt;remote\_name&gt;&lt;remote\_repo\_url&gt;
 -   The is simply an alias that points to the . Generally, is the alias
     used for the central, remote repository.
 
--   To view your remote connections to other repositories: \| git
-    remote\|
+-   To view your remote connections to other repositories: ` git
+    remote`
 
 ## Push your commits to the remote repository
 
 -   Use to upload the local repository content to the remote repository:
-    \| git push -u origin master\|
+    ` git push -u origin master`
 
 -   is the name of the remote repository and is the local branch
 
@@ -247,11 +248,11 @@ changes git commit -m "Testing changes" \# commit changes
 git log \# view commit history
 ```
 
--   Push new commits to remote pyclivac repository using : \| git push
-    origin master \|
+-   Push new commits to remote pyclivac repository using : ` git push
+    origin master `
 
 -   The *first* time you push to the remote repository, include the flag
-    to set as the upstream branch: \| git push -u origin master\|
+    to set as the upstream branch: ` git push -u origin master`
 
 -   Executing the previous command sets up a direct relationship between
     your local branch and the remote branch (i.e., your local branch is
@@ -290,7 +291,7 @@ git merge origin/master \# brings your local branch up-to-date
 
 -   To see what commits or changes have been added to origin/master
     BEFORE merging them into your local branch, use the following
-    command: \| git log –oneline master..origin/master\| The syntax is
+    command: ` git log –oneline master..origin/master` The syntax is
     useful for comparing branches. Here, it will display all the commits
     on the remote that are not in our local . The option condenses
     commits to a single line.
@@ -301,13 +302,13 @@ git merge origin/master \# brings your local branch up-to-date
 
 -   The command is used to remove files or folders from a git
     repository. To remove a single file from the repository and delete
-    it from the working directory: \| git rm &lt;filename&gt;\|
+    it from the working directory: ` git rm &lt;filename&gt;`
 
--   To remove a directory and all of its contents: \| git rm -r
-    &lt;directory&gt;\|
+-   To remove a directory and all of its contents: ` git rm -r
+    &lt;directory&gt;`
 
 -   To remove a file from your git repository *without* deleting the
-    file from your local environment: \| git rm –cached &lt;file&gt;\|
+    file from your local environment: ` git rm –cached &lt;file&gt;`
 
 -   The command is not permanent. It only updates the staging
     environment and the working directory. The file removal is not
