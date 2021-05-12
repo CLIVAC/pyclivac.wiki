@@ -39,7 +39,7 @@ located in the root of the project directory.
 -   Install Git on your local machine. To check if Git is already
     installed, open a terminal and enter the command . For example:
 
-```
+```python
 git –version 
 git version 2.21.0
 ```
@@ -58,7 +58,7 @@ can follow the instructions to install Git
     following commands:
    
 
-```
+```python
 git config –global user.name "tessamontini" 
 git config –global user.email "tmontini@ucsb.edu"
 ```
@@ -71,7 +71,7 @@ git config –global user.email "tmontini@ucsb.edu"
 -   In your folder, create a new project directory called
 
 
-```
+```python
 cd /home/montini/repos 
 mkdir test-project
 ```
@@ -81,7 +81,7 @@ mkdir test-project
     project by executing the following commands:
 
 
-```
+```python
 cd test-project git init
 ```
 
@@ -114,7 +114,7 @@ repo, it will not override the existing configuration.
     copy of its current state, add the file to the staging environment
     using:
 
-```
+```python
 git add testfile.txt 
 git status
 ```
@@ -174,8 +174,8 @@ git status
 
 
 
-```
-cd  /repos/test-project 
+```python
+cd  ~/repos/test-project 
 git remote add <remote_name> <remote_repo_url>
 ```
 
@@ -202,8 +202,9 @@ repository, .
 
 -   Clone an existing remote repository to your local machine using
 
-``` 
-cd  /repos git clone <repository url>
+```python 
+cd  ~/repos 
+git clone <repository url>
 ```
 
 -   The URL for the GitHub repo is:
@@ -230,7 +231,7 @@ cd  /repos git clone <repository url>
 
 
 
-```
+```python
 cd  /repos/pyclivac 
 emacs test.py
 ```
@@ -241,11 +242,11 @@ emacs test.py
 
 -   Stage and commit your changes:
 
-```
-git status \# view current state of repo 
-git add test.py \# stage
-changes git commit -m "Testing changes" \# commit changes 
-git log \# view commit history
+```python
+git status # view current state of repo 
+git add test.py # stage
+changes git commit -m "Testing changes" # commit changes 
+git log # view commit history
 ```
 
 -   Push new commits to remote pyclivac repository using : ` git push
@@ -282,10 +283,10 @@ git log \# view commit history
     synchronizing your local repository with the remote pyclivac
     repository using the preferred & method:
 
-```
-git fetch origin \# fetches data from the remote origin/master git
-status \# shows how many commits your local branch is behind, if any
-git merge origin/master \# brings your local branch up-to-date
+```python
+git fetch origin # fetches data from the remote origin/master git
+status # shows how many commits your local branch is behind, if any
+git merge origin/master # brings your local branch up-to-date
 (merge changes)
 ```
 
@@ -318,7 +319,7 @@ git merge origin/master \# brings your local branch up-to-date
 -   The workflow for removing a file from a remote repository without
     deleting it from your local working directory is as follows:
 
-```
+```python
 git rm –cached testfile.txt 
 git status 
 git commit -m "removed testfile.txt"
@@ -329,10 +330,10 @@ git push origin
 
 -   To view an earlier state of the project:
 
-```
-git log –oneline \# list commit IDs and descriptions 
-git checkout <ID> \# visit earlier state of the project 
-git checkout master \# return to current state of the project
+```python
+git log –oneline # list commit IDs and descriptions 
+git checkout <ID> # visit earlier state of the project 
+git checkout master # return to current state of the project
 ```
 
 ## Undoing commits:  <span style="color: dkgry">git reset vs. git revert</span>
