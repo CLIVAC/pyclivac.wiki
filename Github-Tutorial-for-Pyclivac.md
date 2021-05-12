@@ -176,7 +176,7 @@ git status
 
 ```
 cd  /repos/test-project 
-git remote add &lt;remote\_name&gt;&lt;remote\_repo\_url&gt;
+git remote add <remote_name> <remote_repo_url>
 ```
 
 -   The is simply an alias that points to the . Generally, is the alias
