@@ -203,7 +203,7 @@ repository, .
 -   Clone an existing remote repository to your local machine using
 
 ``` 
-cd  /repos git clone &lt;repository url&gt;
+cd  /repos git clone <repository url>
 ```
 
 -   The URL for the GitHub repo is:
@@ -302,13 +302,13 @@ git merge origin/master \# brings your local branch up-to-date
 
 -   The command is used to remove files or folders from a git
     repository. To remove a single file from the repository and delete
-    it from the working directory: ` git rm &lt;filename&gt;`
+    it from the working directory: ` git rm <filename>`
 
 -   To remove a directory and all of its contents: ` git rm -r
-    &lt;directory&gt;`
+    <directory>`
 
 -   To remove a file from your git repository *without* deleting the
-    file from your local environment: ` git rm –cached &lt;file&gt;`
+    file from your local environment: ` git rm –cached <file>`
 
 -   The command is not permanent. It only updates the staging
     environment and the working directory. The file removal is not
@@ -331,7 +331,7 @@ git push origin
 
 ```
 git log –oneline \# list commit IDs and descriptions 
-git checkout &lt;ID&gt; \# visit earlier state of the project 
+git checkout <ID> \# visit earlier state of the project 
 git checkout master \# return to current state of the project
 ```
 
