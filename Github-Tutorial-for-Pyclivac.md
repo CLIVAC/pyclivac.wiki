@@ -243,10 +243,10 @@ emacs test.py
 -   Stage and commit your changes:
 
 ```python
-git status # view current state of repo 
-git add test.py # stage
-changes git commit -m "Testing changes" # commit changes 
-git log # view commit history
+git status                                  # view current state of repo 
+git add test.py                             # stage
+changes git commit -m "Testing changes"     # commit changes 
+git log                                     # view commit history
 ```
 
 -   Push new commits to remote pyclivac repository using : ` git push
@@ -284,8 +284,8 @@ git log # view commit history
     repository using the preferred & method:
 
 ```python
-git fetch origin # fetches data from the remote origin/master git
-status # shows how many commits your local branch is behind, if any
+git fetch origin        # fetches data from the remote origin/master git
+status                  # shows how many commits your local branch is behind, if any
 git merge origin/master # brings your local branch up-to-date
 (merge changes)
 ```
@@ -331,9 +331,9 @@ git push origin
 -   To view an earlier state of the project:
 
 ```python
-git log –oneline # list commit IDs and descriptions 
-git checkout <ID> # visit earlier state of the project 
-git checkout master # return to current state of the project
+git log –oneline        # list commit IDs and descriptions 
+git checkout <ID>       # visit earlier state of the project 
+git checkout master     # return to current state of the project
 ```
 
 ## Undoing commits:  <span style="color: dkgry">git reset vs. git revert</span>
