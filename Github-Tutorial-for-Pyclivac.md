@@ -123,7 +123,7 @@ git status
 `git status` shows you which changes have been staged,
 which haven’t, and which files aren’t being tracked by Git.
 
-## Stage your changes with git add
+## Stage your changes with `git add`
 
 -   When you’re finished making changes to a file, or ready to save a
     copy of its current state, add the file to the staging environment
@@ -304,7 +304,7 @@ git merge origin/master     # brings your local branch up-to-date (merge changes
     command: 
     
 ```bash
-git log --oneline master..origin/master` 
+git log --oneline master..origin/master
 ```
 
 The `<master>..<some-branch>` syntax is useful for comparing branches. Here, it will display all the commits on the remote `origin/master` that are not in our local `<master>`. The `--oneline` option condenses commits to a single line.
