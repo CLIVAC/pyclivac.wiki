@@ -37,7 +37,7 @@ located in the root of the project directory.
 # Getting Started
 
 -   Install Git on your local machine. To check if Git is already
-    installed, open a terminal and enter the command . For example:
+    installed, open a terminal and enter the command `git --version`. For example:
 
 ```python
 git –version 
@@ -68,7 +68,7 @@ git config –global user.email "tmontini@ucsb.edu"
 
 # Create a local git repository
 
--   In your folder, create a new project directory called
+-   In your folder, create a new project directory called **test-project**.
 
 
 ```python
@@ -82,15 +82,16 @@ mkdir test-project
 
 
 ```python
-cd test-project git init
+cd test-project 
+git init
 ```
 
-The command adds a new git repository to the current working
-directory. Executing this command will create a new subdirectory in
-. It will also create a new master branch (more on branches later).
-Generally, is a one-time command used during the initial set-up of a
-new repository. However, if you happen to run in an existing git
-repo, it will not override the existing configuration.
+The `git init` command adds a new git repository to the current working
+directory. Executing this command will create a new `.git` subdirectory in
+**test-project**. It will also create a new master branch (more on branches later).
+Generally, `git init` is a one-time command used during the initial set-up of a
+new repository. However, if you happen to run `git init` in an existing git
+repo, it will not override the existing `.git` configuration.
 
 # Saving changes to the repository: the staging environment & the commit
 
@@ -98,14 +99,24 @@ repo, it will not override the existing configuration.
 
 ## Edit your files in your current working directory
 
--   Here, we will add a new file to the test-project directory ` touch
-    testfile.txt` At this point, files have been added and/or modified
+-   Here, we will add a new file to the **test-project** directory: 
+
+``` 
+touch testfile.txt
+```
+    At this point, files have been added and/or modified
     inside a folder containing a git repo. Git will notice that changes
     have been made, but it won’t officially track those changes unless
     we explicitly put them into a commit.
 
 -   Run the git status command to see modified files in the working
-    directory. ` git status` shows you which changes have been staged,
+    directory. 
+
+```
+git status
+``` 
+
+    `git status` shows you which changes have been staged,
     which haven’t, and which files aren’t being tracked by Git.
 
 ## Stage your changes with git add
@@ -119,7 +130,7 @@ git add testfile.txt
 git status
 ```
 
--   The result of should now show that testfile.txt has been added to
+-   The result of `git status` should now show that testfile.txt has been added to
     the staged environment. Any changes to files in the staged
     environment can be thought of as "pending changes", which have not
     been saved or *committed* yet.
@@ -131,19 +142,26 @@ git status
 ## Commit staged content to the project history
 
 -   Once you’re satisfied with the staged changes, you can commit the
-    staged snapshot to project history using . ` git commit -m "Message
-    about this commit"`
+    staged snapshot to project history using `git commit`. 
 
--   The saves a snapshot or version of the project’s current state into
+```
+git commit -m "Message about this commit"
+```
+
+-   The `git commit` saves a snapshot or version of the project’s current state into
     the committed history. The committed history contains all of the
     project changes and historical versions. Commits can be thought of
     as project checkpoints that can be viewed or reverted to at any
     time.
 
--   To view your project’s committed history: ` git log`
+-   To view your project’s committed history: 
 
--   lists the project’s committed history, with options to filter it and
-    search for specific changes. On the other hand, shows the current
+```
+git log
+```
+
+-   `git log` lists the project’s committed history, with options to filter it and
+    search for specific changes. On the other hand, `git status` shows the current
     state of the working directory and staged area, but it does not show
     the committed history.
 
@@ -162,7 +180,7 @@ git status
 -   Once you click ’Create Repository’, GitHub will ask if you want to
     create a new repo from scratch or push an existing repo from the
     command line. Since we’ve already created a local repository, we’ll
-    follow the second option to push our repo onto GitHub.
+    follow the second option to push our **test-project** repo onto GitHub.
 
 -   At this point, GitHub will provide a Git URL that will be used to
     configure the connection between the local and remote repositories.
@@ -170,35 +188,37 @@ git status
 ## Map the local repo to the remote repo
 
 -   In your local repository, create a new connection to the remote repo
-    you just created by using the command:
-
-
+    you just created by using the `git remote` command:
 
 ```python
 cd  ~/repos/test-project 
 git remote add <remote_name> <remote_repo_url>
 ```
 
--   The is simply an alias that points to the . Generally, is the alias
-    used for the central, remote repository.
+-   The `<remote name>` is simply an alias that points to the `<remote_repo_url>`. Generally, `"origin"` is the alias used for the central, remote repository.
 
--   To view your remote connections to other repositories: ` git
-    remote`
+-   To view your remote connections to other repositories: 
+
+```python
+git remote
+```
 
 ## Push your commits to the remote repository
 
--   Use to upload the local repository content to the remote repository:
-    ` git push -u origin master`
+-   Use `git push` to upload the local repository content to the remote repository:
 
--   is the name of the remote repository and is the local branch
+```python
+git push -u origin master
+```
 
--   sets as the upstream branch
+-  `origin` is the name of the remote repository and `master` is the local branch
+
+-  `-u` sets `origin` as the upstream branch
 
 # Cloning an existing repository
 
-In the previous examples, we have been working in the locally-created
-repository. Now, we will begin working with an existing remote
-repository, .
+In the previous examples, we have been working in the locally-created **test-project**
+repository. Now, we will begin working with an existing remote repository, **pyclivac**.
 
 -   Clone an existing remote repository to your local machine using
 
@@ -284,10 +304,9 @@ git log                                     # view commit history
     repository using the preferred & method:
 
 ```python
-git fetch origin        # fetches data from the remote origin/master git
-status                  # shows how many commits your local branch is behind, if any
-git merge origin/master # brings your local branch up-to-date
-(merge changes)
+git fetch origin            # fetches data from the remote origin/master git
+status                      # shows how many commits your local branch is behind, if any
+git merge origin/master     # brings your local branch up-to-date (merge changes)  
 ```
 
 -   To see what commits or changes have been added to origin/master
