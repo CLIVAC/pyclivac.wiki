@@ -104,10 +104,11 @@ repo, it will not override the existing `.git` configuration.
 ``` 
 touch testfile.txt
 ```
-    At this point, files have been added and/or modified
-    inside a folder containing a git repo. Git will notice that changes
-    have been made, but it won’t officially track those changes unless
-    we explicitly put them into a commit.
+
+At this point, files have been added and/or modified
+inside a folder containing a git repo. Git will notice that changes
+have been made, but it won’t officially track those changes unless
+we explicitly put them into a commit.
 
 -   Run the git status command to see modified files in the working
     directory. 
@@ -116,8 +117,8 @@ touch testfile.txt
 git status
 ``` 
 
-    `git status` shows you which changes have been staged,
-    which haven’t, and which files aren’t being tracked by Git.
+`git status` shows you which changes have been staged,
+which haven’t, and which files aren’t being tracked by Git.
 
 ## Stage your changes with git add
 
@@ -173,9 +174,8 @@ git log
     repo on GitHub, log in and click the green ’+ New repository’ button
     on the GitHub home page.
 
--   Fill in the repository name (e.g., ) and a brief description. Other
-    set up options include changing the privacy settings, adding a
-    license, and/or adding a file (you can ignore these for now).
+-   Fill in the repository name (e.g., **test-repo**) and a brief         
+    description. Other set up options include changing the privacy settings, adding a license, and/or adding a `.gitignore` file (you can ignore these for now).
 
 -   Once you click ’Create Repository’, GitHub will ask if you want to
     create a new repo from scratch or push an existing repo from the
@@ -230,11 +230,7 @@ git clone <repository url>
 -   The URL for the **pyclivac** GitHub repo is:
     <https://github.com/CLIVAC/pyclivac.git>
 
--   Executing the previous commands will create a new folder named **pyclivac** on
-    your local machine that contains all of the contents of the central
-    repository. The command also automatically configures a remote
-    connection with the alias that points back to the cloned repository
-    (so you don’t need to run `git remote add`).
+-   Executing the previous commands will create a new folder named **pyclivac** on your local machine that contains all of the contents of the central repository. The `git clone` command also automatically configures a remote connection with the alias that points back to the cloned repository (so you don’t need to run `git remote add`).
 
 -   Like `git init`, `git clone`, is also a one-time command used when first creating the local repository.
 
@@ -242,11 +238,11 @@ git clone <repository url>
 
 ## Upload content from local repo to remote repo
 
--   For this example, you may use the file (located in your cloned
+-   For this example, you may use the file **test.py** (located in your cloned
     pyclivac repository) to practice committing changes and uploading,
     or *pushing*, them to the central pyclivac repository on GitHub.
 
--   to the folder on your local machine and open the file named :
+-  `cd` to the folder on your local machine and open the file named **test.py**:
 
 
 
@@ -268,71 +264,77 @@ changes git commit -m "Testing changes"     # commit changes
 git log                                     # view commit history
 ```
 
--   Push new commits to remote pyclivac repository using : ` git push
-    origin master `
+-   Push new commits to remote pyclivac repository using `git push`: 
 
--   The *first* time you push to the remote repository, include the flag
-    to set as the upstream branch: ` git push -u origin master`
+```python
+git push origin master 
+```
+
+-   The *first* time you push to the remote repository, include the `-u` flag
+    to set `origin/master` as the upstream branch:
+    
+```python
+git push -u origin master
+```
 
 -   Executing the previous command sets up a direct relationship between
-    your local branch and the remote branch (i.e., your local branch is
-    now "tracking" the remote branch). Now on your local , you can run
-    and without any parameters and git will automatically know the
-    upstream branch to push or fetch changes.
+    your local `master` branch and the remote `origin/master` branch (i.e., your local branch is now "tracking" the remote branch). Now on your local `master`, you can run `git push` and `git fetch` without any parameters and git will automatically know the upstream branch to push or fetch changes.
 
 ## Download content from remote repo to local repo
 
--   The and commands are both used to download content from a remote
-    repo into your local repository.
+-   The `git fetch` and `git pull` commands are both used to download content from a remote repo into your local repository.
 
--   is considered the "safe version" – it downloads remote content to an
-    isolated location and doesn’t force you to merge the changes into
-    your local repo. Therefore, executing will have no effect on the
-    work in your local repository. Fetched content is stored in a
-    read-only branch (origin/master), which allows you to review commits
-    before integrating them into your local repo.
+-  `git fetch` is considered the "safe version" – it downloads remote content to an isolated location and doesn’t force you to merge the changes into your local repo. Therefore, executing `git fetch` will have no effect on the work in your local repository. Fetched content is stored in a read-only branch (origin/master), which allows you to review commits before integrating them into your local repo.
 
--   is considered the more aggressive way to download and sync content.
-    The command automatically executes a merge between the downloaded
-    remote content and the active local repo, which can cause conflicts
-    if you have pending changes. Basically, combines the actions of and
-    into a single command.
+-   `git pull` is considered the more aggressive way to download and sync content. The `git pull` command automatically executes a merge between the downloaded remote content and the active local repo, which can cause conflicts if you have pending changes. Basically, `git pull` combines the actions of `git fetch` and `git merge` into a single command.
 
 -   The following commands walk through the typical workflow for
     synchronizing your local repository with the remote pyclivac
-    repository using the preferred & method:
+    repository using the preferred `git fetch` & `git merge` method:
 
 ```python
-git fetch origin            # fetches data from the remote origin/master git
-status                      # shows how many commits your local branch is behind, if any
+git fetch origin            # fetches data from the remote origin/master 
+git status                  # shows how many commits your local branch is behind, if any
 git merge origin/master     # brings your local branch up-to-date (merge changes)  
 ```
 
 -   To see what commits or changes have been added to origin/master
     BEFORE merging them into your local branch, use the following
-    command: ` git log –oneline master..origin/master` The syntax is
-    useful for comparing branches. Here, it will display all the commits
-    on the remote that are not in our local . The option condenses
-    commits to a single line.
+    command: 
+    
+```python
+git log –oneline master..origin/master` 
+```
+
+The `<master>..<some-branch>` syntax is useful for comparing branches. Here, it will display all the commits on the remote `origin/master` that are not in our local `<master>`. The `--oneline` option condenses commits to a single line.
 
 # Undoing changes
 
-## Removing files from a git repository:  <span style="color: dkgry">git rm</span>
+## Removing files from a git repository:  `git rm`
 
--   The command is used to remove files or folders from a git
+-   The `git rm` command is used to remove files or folders from a git
     repository. To remove a single file from the repository and delete
-    it from the working directory: ` git rm <filename>`
+    it from the working directory: 
+    
+```python
+git rm <filename>
+```
 
--   To remove a directory and all of its contents: ` git rm -r
-    <directory>`
+-   To remove a directory and all of its contents: 
+
+```python
+git rm -r <directory>
+```
 
 -   To remove a file from your git repository *without* deleting the
-    file from your local environment: ` git rm –cached <file>`
+    file from your local environment: 
+```python
+git rm –cached <file>
+```
 
--   The command is not permanent. It only updates the staging
+-   The `git rm` command is not permanent. It only updates the staging
     environment and the working directory. The file removal is not
-    enforced until a new commit is made and then is executed to remove
-    the files from the remote repository.
+    enforced until a new commit is made and then `git push` is executed to remove the files from the remote repository.
 
 -   The workflow for removing a file from a remote repository without
     deleting it from your local working directory is as follows:
@@ -354,11 +356,11 @@ git checkout <ID>       # visit earlier state of the project
 git checkout master     # return to current state of the project
 ```
 
-## Undoing commits:  <span style="color: dkgry">git reset vs. git revert</span>
+## Undoing commits:  `git reset` vs `git revert`
 
--   is best used for undoing local private changes
+-   `git reset` is best used for undoing local private changes
 
--   is best used for undoing shared public changes
+-   `git revert` is best used for undoing shared public changes
 
 # References and useful tutorials
 
