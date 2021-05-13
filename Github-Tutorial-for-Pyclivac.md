@@ -220,24 +220,23 @@ git push -u origin master
 In the previous examples, we have been working in the locally-created **test-project**
 repository. Now, we will begin working with an existing remote repository, **pyclivac**.
 
--   Clone an existing remote repository to your local machine using
+-   Clone an existing remote repository to your local machine using `git clone`
 
 ```python 
 cd  ~/repos 
 git clone <repository url>
 ```
 
--   The URL for the GitHub repo is:
-    <https://github.com/dlnash/pyclivac.git>
+-   The URL for the **pyclivac** GitHub repo is:
+    <https://github.com/CLIVAC/pyclivac.git>
 
--   Executing the previous commands will create a new folder named on
+-   Executing the previous commands will create a new folder named **pyclivac** on
     your local machine that contains all of the contents of the central
     repository. The command also automatically configures a remote
     connection with the alias that points back to the cloned repository
-    (so you don’t need to run ).
+    (so you don’t need to run `git remote add`).
 
--   Like , is also a one-time command used when first creating the local
-    repository.
+-   Like `git init`, `git clone`, is also a one-time command used when first creating the local repository.
 
 # Syncing your local repo with the remote repo
 
