@@ -37,7 +37,7 @@ This page contains some helpful links for learning python for climate science. I
 
 [Python Modules](https://www.codementor.io/waseem599/python-modules-all-you-need-to-know-v1rvvdbt7)
 
-[Markdown Tutorial](https://www.markdowntutorial.com/lesson/)
+[Markdown Tutorial](https://www.markdowntutorial.com)
 
 ### Weather Forecast Sites
 [Weather analyses of circulation, sea level pressure, temperature](http://earth.nullschool.net/)
