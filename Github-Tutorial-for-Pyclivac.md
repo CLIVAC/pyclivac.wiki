@@ -1,10 +1,3 @@
-<div class="center">
-
-**Git/GitHub Tutorial for Pyclivac**  
-Tessa Montini, <tmontini@ucsb.edu>
-
-</div>
-
 # Introduction
 
 ## What is Git?
