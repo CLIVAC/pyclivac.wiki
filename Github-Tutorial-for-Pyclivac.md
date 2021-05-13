@@ -31,7 +31,7 @@ A repository (or *repo*) can be thought of as the storage container for
 your project. A git repository contains a working copy of all the
 project files (the *working directory*), as well as a complete copy of
 the project’s version history and changes. The change history
-(*repository*) files are stored in the hidden subdirectory, which
+(*repository*) files are stored in the hidden `.git` subdirectory, which
 located in the root of the project directory.
 
 # Getting Started
@@ -39,8 +39,8 @@ located in the root of the project directory.
 -   Install Git on your local machine. To check if Git is already
     installed, open a terminal and enter the command `git --version`. For example:
 
-```python
-git –version 
+```bash
+git --version 
 git version 2.21.0
 ```
 
@@ -58,21 +58,24 @@ can follow the instructions to install Git
     following commands:
    
 
-```python
-git config –global user.name "tessamontini" 
-git config –global user.email "tmontini@ucsb.edu"
+```bash
+git config --global user.name "tessamontini" 
+git config --global user.email "tmontini@ucsb.edu"
 ```
 
--   Create a parent directory on your local machine to store all of your
-    git projects. For example: ` mkdir /home/montini/repos`
+-   Create a parent directory on your local machine to store all of your git projects. For example: 
+
+```bash
+mkdir /home/<username>/repos
+```
 
 # Create a local git repository
 
 -   In your folder, create a new project directory called **test-project**.
 
 
-```python
-cd /home/montini/repos 
+```bash
+cd /home/<username>/repos 
 mkdir test-project
 ```
 
@@ -81,7 +84,7 @@ mkdir test-project
     project by executing the following commands:
 
 
-```python
+```bash
 cd test-project 
 git init
 ```
@@ -101,7 +104,7 @@ repo, it will not override the existing `.git` configuration.
 
 -   Here, we will add a new file to the **test-project** directory: 
 
-``` 
+``` bash
 touch testfile.txt
 ```
 
@@ -113,7 +116,7 @@ we explicitly put them into a commit.
 -   Run the git status command to see modified files in the working
     directory. 
 
-```
+```bash
 git status
 ``` 
 
@@ -126,7 +129,7 @@ which haven’t, and which files aren’t being tracked by Git.
     copy of its current state, add the file to the staging environment
     using:
 
-```python
+```bash
 git add testfile.txt 
 git status
 ```
@@ -145,7 +148,7 @@ git status
 -   Once you’re satisfied with the staged changes, you can commit the
     staged snapshot to project history using `git commit`. 
 
-```
+```bash
 git commit -m "Message about this commit"
 ```
 
@@ -157,7 +160,7 @@ git commit -m "Message about this commit"
 
 -   To view your project’s committed history: 
 
-```
+```bash
 git log
 ```
 
@@ -174,8 +177,7 @@ git log
     repo on GitHub, log in and click the green ’+ New repository’ button
     on the GitHub home page.
 
--   Fill in the repository name (e.g., **test-repo**) and a brief         
-    description. Other set up options include changing the privacy settings, adding a license, and/or adding a `.gitignore` file (you can ignore these for now).
+-   Fill in the repository name (e.g., **test-repo**) and a brief description. Other set up options include changing the privacy settings, adding a license, and/or adding a `.gitignore` file (you can ignore these for now).
 
 -   Once you click ’Create Repository’, GitHub will ask if you want to
     create a new repo from scratch or push an existing repo from the
@@ -190,7 +192,7 @@ git log
 -   In your local repository, create a new connection to the remote repo
     you just created by using the `git remote` command:
 
-```python
+```bash
 cd  ~/repos/test-project 
 git remote add <remote_name> <remote_repo_url>
 ```
@@ -199,7 +201,7 @@ git remote add <remote_name> <remote_repo_url>
 
 -   To view your remote connections to other repositories: 
 
-```python
+```bash
 git remote
 ```
 
@@ -207,7 +209,7 @@ git remote
 
 -   Use `git push` to upload the local repository content to the remote repository:
 
-```python
+```bash
 git push -u origin master
 ```
 
@@ -222,7 +224,7 @@ repository. Now, we will begin working with an existing remote repository, **pyc
 
 -   Clone an existing remote repository to your local machine using `git clone`
 
-```python 
+```bash
 cd  ~/repos 
 git clone <repository url>
 ```
@@ -246,18 +248,17 @@ git clone <repository url>
 
 
 
-```python
-cd  /repos/pyclivac 
+```bash
+cd  ~/repos/pyclivac 
 emacs test.py
 ```
 
 
--   Add some lines of code and/or comments to , then save your changes
-    and exit.
+-   Add some lines of code and/or comments to **test.py**, then save your changes and exit.
 
 -   Stage and commit your changes:
 
-```python
+```bash
 git status                                  # view current state of repo 
 git add test.py                             # stage
 changes git commit -m "Testing changes"     # commit changes 
@@ -266,14 +267,14 @@ git log                                     # view commit history
 
 -   Push new commits to remote pyclivac repository using `git push`: 
 
-```python
+```bash
 git push origin master 
 ```
 
 -   The *first* time you push to the remote repository, include the `-u` flag
     to set `origin/master` as the upstream branch:
     
-```python
+```bash
 git push -u origin master
 ```
 
@@ -292,7 +293,7 @@ git push -u origin master
     synchronizing your local repository with the remote pyclivac
     repository using the preferred `git fetch` & `git merge` method:
 
-```python
+```bash
 git fetch origin            # fetches data from the remote origin/master 
 git status                  # shows how many commits your local branch is behind, if any
 git merge origin/master     # brings your local branch up-to-date (merge changes)  
@@ -302,8 +303,8 @@ git merge origin/master     # brings your local branch up-to-date (merge changes
     BEFORE merging them into your local branch, use the following
     command: 
     
-```python
-git log –oneline master..origin/master` 
+```bash
+git log --oneline master..origin/master` 
 ```
 
 The `<master>..<some-branch>` syntax is useful for comparing branches. Here, it will display all the commits on the remote `origin/master` that are not in our local `<master>`. The `--oneline` option condenses commits to a single line.
@@ -316,20 +317,20 @@ The `<master>..<some-branch>` syntax is useful for comparing branches. Here, it 
     repository. To remove a single file from the repository and delete
     it from the working directory: 
     
-```python
+```bash
 git rm <filename>
 ```
 
 -   To remove a directory and all of its contents: 
 
-```python
+```bash
 git rm -r <directory>
 ```
 
 -   To remove a file from your git repository *without* deleting the
     file from your local environment: 
-```python
-git rm –cached <file>
+```bash
+git rm --cached <file>
 ```
 
 -   The `git rm` command is not permanent. It only updates the staging
@@ -339,8 +340,8 @@ git rm –cached <file>
 -   The workflow for removing a file from a remote repository without
     deleting it from your local working directory is as follows:
 
-```python
-git rm –cached testfile.txt 
+```bash
+git rm --cached testfile.txt 
 git status 
 git commit -m "removed testfile.txt"
 git push origin
@@ -350,8 +351,8 @@ git push origin
 
 -   To view an earlier state of the project:
 
-```python
-git log –oneline        # list commit IDs and descriptions 
+```bash
+git log --oneline       # list commit IDs and descriptions 
 git checkout <ID>       # visit earlier state of the project 
 git checkout master     # return to current state of the project
 ```
@@ -379,3 +380,6 @@ git checkout master     # return to current state of the project
 
 5.  GitHub Cheat Sheet
     ([pdf](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf))
+
+6.  Software Carpentry Version Control with Git Workshop
+    <http://swcarpentry.github.io/git-novice/>
