@@ -6,5 +6,6 @@
 > > * > > cdo changes calendar from datetime64 to cftime
 > > * > > example of how to remove 29 Feb
 
-* **era5.x.svd.**
+* **era5.6.svd.notrend.subseas**
 > > > how to create mask array and add to dataset
+> > > xarray.rolling
