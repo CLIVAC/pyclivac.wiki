@@ -7,5 +7,5 @@
 > > * > > example of how to remove 29 Feb
 
 * **era5.6.svd.notrend.subseas**
-> > > how to create mask array and add to dataset
-> > > xarray.rolling
+> > * > how to create mask array and add to dataset
+> > * >  xarray.rolling
