@@ -30,13 +30,19 @@ This is by far the most versatile and secure way to transfer files between great
 
 The `put` command copies files from the local machine to the remote machine and the `get` command copies files from the remote machine to the local machine. You may use unix wildcards to move multiple files of a similar type or naming convention.
 
-```bash
-get <pre><i>remote_path [local-path] </i> </pre>
+```
+get 
+<pre>
+<i>remote_path [local-path] </i>
+</pre>
 ```
 
 or 
-```bash
-put <pre><i>local_path [remote-path] </i> </pre>
+```
+put 
+<pre>
+<i>local_path [remote-path] </i> 
+</pre>
 ```
 
 If you receive the error:
