@@ -1,5 +1,7 @@
 Options for transferring files between great and local machine:
-1) **For Windows**: Map a network drive
+### 1) Map a network drive
+
+**For Windows**: 
 - Open Windows Explorer
 - Click "Map Network Drive"
 - Choose a drive letter that is currently unused (e.g. Z:)
@@ -13,7 +15,7 @@ Options for transferring files between great and local machine:
 
 This option is really useful for dragging and dropping one or two files.
 
-2) Use a file transfer client like FileZilla
+### 2) Use a file transfer client like FileZilla
 
 - Host is sftp://great.eri.ucsb.edu
 - Enter your username and password
@@ -21,7 +23,7 @@ This option is really useful for dragging and dropping one or two files.
 
 FileZilla allows for other protocols such as ftp. This option is very useful if you have a whole folder of files you want to transfer over a long period of time (big files/lots of little files). This option is also useful if you are downloading data from a server using ftp. If you are uncomfortable with the command line, a file transfer protocol can be your "training wheels" until you are more comfortable with the command line.
 
-3) Use command-line protocol such as sftp. 
+### 3) Use command-line protocol such as sftp. 
 
 This is by far the most versatile and secure way to transfer files between great and your local machine (or your local machine and other servers). 
 
