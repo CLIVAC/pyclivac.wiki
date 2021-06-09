@@ -31,15 +31,21 @@ This is by far the most versatile and secure way to transfer files between great
 The `put` command copies files from the local machine to the remote machine and the `get` command copies files from the remote machine to the local machine. You may use unix wildcards to move multiple files of a similar type or naming convention.
 
 ```bash
-get *remote_path [local-path]*
+get <pre><i>remote_path [local-path] </i> </pre>
 ```
 
 or 
 ```bash
-put *local_path [remote_path]*
+put <pre><i>local_path [remote-path] </i> </pre>
 ```
 
-If you receive the error `Received message too long 1936684402 Ensure the remote shell produces no output for non-interactive sessions.`, then you will need to modify your .cshrc on great. ssh to login to great and open your .cshrc using whatever editor you prefer. Locate the following lines (should be near the beginning of the file):
+If you receive the error:
+
+```
+Received message too long 1936684402 Ensure the remote shell produces no output for non-interactive sessions.
+```
+
+then you will need to modify your .cshrc on great. ssh to login to great and open your .cshrc using whatever editor you prefer. Locate the following lines (should be near the beginning of the file):
 
 ```bash
 if ( -f /usr/local/share/dot/cshrc ) then
