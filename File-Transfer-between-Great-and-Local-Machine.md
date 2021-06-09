@@ -44,7 +44,7 @@ put <i>local_path [remote-path] </i>
 </pre>
 
 
-If you receive the error:
+**When initially using sftp for great and you receive the error:**
 
 ```
 Received message too long 1936684402 Ensure the remote shell produces no output for non-interactive sessions.
