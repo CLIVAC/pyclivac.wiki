@@ -9,3 +9,6 @@
 * **era5.6.svd.notrend.subseas**
 > > * > how to create mask array and add to dataset
 > > * >  xarray.rolling
+
+* **era5.4.svd.wtrend.fseas**
+> > * > crop data to seasons using (IDL) calendar 
