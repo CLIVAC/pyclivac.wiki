@@ -12,3 +12,4 @@
 
 * **era5.4.svd.wtrend.fseas**
 > > * > crop data to seasons using (IDL) calendar 
+> > * > many places for optimizations (loops)
