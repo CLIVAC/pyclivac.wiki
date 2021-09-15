@@ -13,3 +13,7 @@
 * **era5.4.svd.wtrend.fseas**
 > > * > crop data to seasons using (IDL) calendar 
 > > * > many places for optimizations (loops)
+* ** slp.0.read**
+> > * > read multiple ERA5 slp files 
+> > * > compute daily anomalies
+> > * > mslp anomalies pressure gradients
