@@ -17,3 +17,6 @@
 > > * > read multiple ERA5 slp files 
 > > * > compute daily anomalies
 > > * > mslp anomalies pressure gradients
+
+* * slicing
+> > f1 = xr.open_mfdataset(filenames).sel(time=slice("1948-01","2020-12"),lat=slice(20,-20))
