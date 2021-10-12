@@ -20,3 +20,9 @@
 
 * * slicing
 > > f1 = xr.open_mfdataset(filenames).sel(time=slice("1948-01","2020-12"),lat=slice(20,-20))
+
+* * dataarray
+> > filenames  = '/glade/work/cjones/sst.mnmean.nc' 
+> > f1 = xr.open_dataset(filenames,chunks=None).sel(lat=slice(20,-20))
+> > sst = f1['sst']
+
