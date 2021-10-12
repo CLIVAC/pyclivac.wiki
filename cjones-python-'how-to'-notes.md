@@ -26,3 +26,7 @@ filenames  = '/glade/work/cjones/sst.mnmean.nc'
 f1 = xr.open_dataset(filenames,chunks=None).sel(lat=slice(20,-20))
 sst = f1['sst']
 
+* 
+plt.figure(figsize=[16., 5.])
+sst.sel(lat=40,lon=200,method='nearest').plot()
+
