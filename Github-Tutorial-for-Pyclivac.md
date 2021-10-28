@@ -356,6 +356,21 @@ git checkout master     # return to current state of the project
 
 -   `git revert` is best used for undoing shared public changes
 
+## Setting up two-factor authentication for your repositories
+
+-    Configure your github account for two-factor authentication using the instructions on [this page](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication).
+
+-    Generate and add an ssh key to the ssh-agent on Great using the instructions on [this page](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
+
+-    Add the newly generated ssh-key to your github account using the instructions on [this page](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account). 
+
+-    If you cloned repos on Great previously using the HTTP method, you will need to change those repositories to ssh. Learn more about the difference between ssh and HTTP methods [here](https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories). To do this, go into your repository on Great, and type:
+
+```
+git remote set-url
+origin git@github.com:<Username>/<Project>.git
+```
+
 # References and useful tutorials
 
 1.  Git Reference Manual:  
