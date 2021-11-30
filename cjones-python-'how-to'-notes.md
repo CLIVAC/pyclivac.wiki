@@ -30,3 +30,5 @@ sst = f1['sst']
 sst.sel(lat=40,lon=200,method='nearest').plot()
 
 * * mask arrays: xmca.0.z500.fwi.anom
+
+* * dir (f1) lists all classes
