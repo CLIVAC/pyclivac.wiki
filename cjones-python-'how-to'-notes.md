@@ -33,7 +33,6 @@ sst.sel(lat=40,lon=200,method='nearest').plot()
 
 * * dir (f1) lists all classes
 
-
 ***
+* ERA5.precip: creates netcdf dataarrays, pandas ctime from IDL files
 
-***
