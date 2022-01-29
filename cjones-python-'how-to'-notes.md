@@ -38,4 +38,5 @@ sst.sel(lat=40,lon=200,method='nearest').plot()
 
 ***
 * ERA5.mFFWI: xarrays manipulations
+* * t2dly = t2.resample(time='1D').mean() 
 
