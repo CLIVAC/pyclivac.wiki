@@ -367,8 +367,7 @@ git checkout master     # return to current state of the project
 -    If you cloned repos on Great previously using the HTTP method, you will need to change those repositories to ssh. Learn more about the difference between ssh and HTTP methods [here](https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories). To do this, go into your repository on Great, and type:
 
 ```
-git remote set-url
-origin git@github.com:<Username>/<Project>.git
+git remote set-url origin git@github.com:<Username>/<Project>.git
 ```
 
 # References and useful tutorials
