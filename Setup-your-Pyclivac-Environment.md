@@ -60,7 +60,7 @@ If you are a student, you are elgible for the [Github Student Developer Pack](ht
 
 **3. Clone the Pyclivac repository:**  
 
-```git clone https://github.com/dlnash/pyclivac.git```
+```git clone https://github.com/CLIVAC/pyclivac.git```
 
 
 ### Create a new conda environment
