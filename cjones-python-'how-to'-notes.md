@@ -44,8 +44,10 @@ sst.sel(lat=40,lon=200,method='nearest').plot()
 ***
 * hdwi.prod: xarray manipulations, datasets creation for WRF
 
-*** xwrf xarray package for WRF
+*** 
+xwrf xarray package for WRF
 * labfees/python/xwrf-package-test
 
-*** ufunc applied to xarray
+*** 
+ufunc applied to xarray
 * labfees/python Weibull-test
