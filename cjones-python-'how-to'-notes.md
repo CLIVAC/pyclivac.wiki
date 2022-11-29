@@ -51,3 +51,7 @@ xwrf xarray package for WRF
 *** 
 ufunc applied to xarray
 * labfees/python Weibull-test
+
+***
+dask client 
+* labfees/wrf/lab.2.seas.percentiles
